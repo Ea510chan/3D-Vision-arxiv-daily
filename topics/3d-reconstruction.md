@@ -1,19 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.11.26
+> Updated on 2026.11.30
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-25**|**AnyCam: Anything Can Represent Camera for Video Generation**|Weijie Lyu et.al.|[2611.34944](https://arxiv.org/abs/2611.34944)|null|
-|**2026-11-25**|**MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References**|Michael Baumgartner et.al.|[2611.34932](https://arxiv.org/abs/2611.34932)|null|
-|**2026-11-25**|**WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion**|Yuyang Yin et.al.|[2611.34810](https://arxiv.org/abs/2611.34810)|null|
-|**2026-11-25**|**Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans**|Yifan Jin et.al.|[2611.34489](https://arxiv.org/abs/2611.34489)|null|
-|**2026-11-25**|**OceanFix: Reference-Guided Diffusion for Sparse-View Underwater 3D Reconstruction**|Gen Li et.al.|[2611.34155](https://arxiv.org/abs/2611.34155)|null|
-|**2026-11-25**|**FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images**|Shenxing Wei et.al.|[2611.34128](https://arxiv.org/abs/2611.34128)|null|
-|**2026-11-25**|**Gradient Optical Diffraction Tomography Using Deep Learning-Assisted Amplitude Estimation**|Julianna Winnik et.al.|[2611.34059](https://arxiv.org/abs/2611.34059)|null|
-|**2026-11-25**|**End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation**|Simone Nascivera et.al.|[2611.34046](https://arxiv.org/abs/2611.34046)|null|
-|**2026-11-25**|**Tortho-Gaussian++: Suppressing Geometric Drift and Floaters for Robust Gravity-Aligned TDOM Generation in Large-Scale Aerial Scenes**|Xiang Wang et.al.|[2611.33905](https://arxiv.org/abs/2611.33905)|null|
-|**2026-11-25**|**Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction**|Di Wu et.al.|[2611.33824](https://arxiv.org/abs/2611.33824)|null|
+|2026-11-25|AnyCam: Anything Can Represent Camera for Video Generation|Weijie Lyu et.al.|[2611.34944](https://arxiv.org/abs/2611.34944)|null|
+|2026-11-25|MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References|Michael Baumgartner et.al.|[2611.34932](https://arxiv.org/abs/2611.34932)|null|
+|2026-11-25|WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion|Yuyang Yin et.al.|[2611.34810](https://arxiv.org/abs/2611.34810)|null|
+|2026-11-25|Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans|Yifan Jin et.al.|[2611.34489](https://arxiv.org/abs/2611.34489)|null|
+|2026-11-25|OceanFix: Reference-Guided Diffusion for Sparse-View Underwater 3D Reconstruction|Gen Li et.al.|[2611.34155](https://arxiv.org/abs/2611.34155)|null|
+|2026-11-25|FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images|Shenxing Wei et.al.|[2611.34128](https://arxiv.org/abs/2611.34128)|null|
+|2026-11-25|Gradient Optical Diffraction Tomography Using Deep Learning-Assisted Amplitude Estimation|Julianna Winnik et.al.|[2611.34059](https://arxiv.org/abs/2611.34059)|null|
+|2026-11-25|End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation|Simone Nascivera et.al.|[2611.34046](https://arxiv.org/abs/2611.34046)|null|
+|2026-11-25|Tortho-Gaussian++: Suppressing Geometric Drift and Floaters for Robust Gravity-Aligned TDOM Generation in Large-Scale Aerial Scenes|Xiang Wang et.al.|[2611.33905](https://arxiv.org/abs/2611.33905)|null|
+|2026-11-25|Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction|Di Wu et.al.|[2611.33824](https://arxiv.org/abs/2611.33824)|null|
 |2026-11-19|Hydrodynamic modeling of liquid metal field emitter deformation under combined RF and DC magnetic fields|Yuan-Zhi Lim et.al.|[2611.26518](https://arxiv.org/abs/2611.26518)|null|
 |2026-11-19|SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention|Aoxiang Fan et.al.|[2611.26493](https://arxiv.org/abs/2611.26493)|null|
 |2026-11-19|FirstCross: Convex Single-Photon 3D Reconstruction from Sparse Views|Chi-Wei Lee et.al.|[2611.26321](https://arxiv.org/abs/2611.26321)|null|
@@ -81,7 +81,7 @@
 |2026-06-30|AeroVerse-SatAgent: UAV-Satellite Collaborative Spatial Reasoning Inspired by the Dual Visual Pathway Theory of Cognitive Neuroscience|Wenyi Zhang et.al.|[2606.31467](https://arxiv.org/abs/2606.31467)|null|
 |2026-06-30|WarpHammer: Densifying Scene Warps with 3D Object Priors for Extreme View Synthesis|Michael Green et.al.|[2606.31258](https://arxiv.org/abs/2606.31258)|null|
 |2026-06-30|Due-to-Heatwaves Faults in Urban Distribution System: An Identification Approach|Andrea Mazza et.al.|[2606.31210](https://arxiv.org/abs/2606.31210)|null|
-|2026-06-30|CasaMaestro: Multi-View Panoramas for House-Scale 3D Reconstruction|Yuzhou Ji et.al.|[2606.31086](https://arxiv.org/abs/2606.31086)|null|
+|2026-06-30|CasaMaestro: Multi-View Panoramas for House-Scale 3D Reconstruction|Yuzhou Ji et.al.|[2606.31086](https://arxiv.org/abs/2606.31086)|**[link](https://github.com/AutoLab-SAI-SJTU/CasaMaestro)**|
 |2026-06-30|AnyMatch: Supercharging Universal Multi-Modal Image Matching with Large-Scale Single-View Images|Meng Yang et.al.|[2606.31077](https://arxiv.org/abs/2606.31077)|null|
 |2026-06-30|Learning Video Dynamics with Predictive Differentiable Rendering|Yujin Tang et.al.|[2606.31050](https://arxiv.org/abs/2606.31050)|[link](https://github.com/yyyujintang/PredGS)|
 |2026-06-25|3D Imaging of Complex Skyrmion and Hopf Topologies in an Extended Sample|I. Binnie et.al.|[2606.27365](https://arxiv.org/abs/2606.27365)|null|
@@ -162,8 +162,8 @@
 |2026-05-07|Ray-Aware Pointer Memory with Adaptive Updates for Streaming 3D Reconstruction|Feifei Li et.al.|[2605.05749](https://arxiv.org/abs/2605.05749)|null|
 |2026-05-07|Sparse-to-Complete: From Sparse Image Captures to Complete 3D Scenes|Yiyang Shen et.al.|[2605.05664](https://arxiv.org/abs/2605.05664)|null|
 |2026-05-06|egenioussBench: A New Dataset for Geospatial Visual Localisation|Phillipp Fanta-Jende et.al.|[2605.05351](https://arxiv.org/abs/2605.05351)|null|
-|2026-05-06|Syn4D: A Multiview Synthetic 4D Dataset|Zeren Jiang et.al.|[2605.05207](https://arxiv.org/abs/2605.05207)|null|
-|2026-05-06|A Bayesian Approach for Task-Specific Next-Best-View Selection with Uncertain Geometry|Jingsen Zhu et.al.|[2605.05095](https://arxiv.org/abs/2605.05095)|null|
+|2026-05-06|Syn4D: A Multiview Synthetic 4D Dataset|Zeren Jiang et.al.|[2605.05207](https://arxiv.org/abs/2605.05207)|**[link](https://github.com/jzr99/Syn4D)**|
+|2026-05-06|A Bayesian Approach for Task-Specific Next-Best-View Selection with Uncertain Geometry|Jingsen Zhu et.al.|[2605.05095](https://arxiv.org/abs/2605.05095)|**[link](https://github.com/jingsenzhu/BayesianNBV)**|
 |2026-05-05|deSEO: Physics-Aware Dataset Creation for High-Resolution Satellite Image Shadow Removal|Lorenzo Beltrame et.al.|[2605.03610](https://arxiv.org/abs/2605.03610)|null|
 |2026-05-05|A simulation- and model-based approach to PI control pairing and tuning for the pyro process in a cement plant|Jan Lorenz Svensen et.al.|[2605.03489](https://arxiv.org/abs/2605.03489)|null|
 |2026-05-05|Quantum Resource Estimation for Minimising Energy Grid Losses|Camille de Valk et.al.|[2605.03467](https://arxiv.org/abs/2605.03467)|null|
@@ -357,16 +357,16 @@
 |2026-01-18|OpenNavMap: Structure-Free Topometric Mapping via Large-Scale Collaborative Localization|Jianhao Jiao et.al.|[2601.12291](https://arxiv.org/abs/2601.12291)|null|
 |2026-01-18|Soft Shadow Diffusion (SSD): Physics-inspired Learning for 3D Computational Periscopy|Fadlullah Raji et.al.|[2601.12257](https://arxiv.org/abs/2601.12257)|null|
 |2026-01-16|Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning|Shaofeng Yin et.al.|[2601.11109](https://arxiv.org/abs/2601.11109)|null|
-|2026-01-15|SurfSLAM: Sim-to-Real Underwater Stereo Reconstruction For Real-Time SLAM|Onur Bagoren et.al.|[2601.10814](https://arxiv.org/abs/2601.10814)|null|
+|2026-01-15|SurfSLAM: Sim-to-Real Underwater Stereo Reconstruction For Real-Time SLAM|Onur Bagoren et.al.|[2601.10814](https://arxiv.org/abs/2601.10814)|**[link](https://github.com/umfieldrobotics/SurfSLAM)**|
 |2026-01-15|Euclid preparation. 3D reconstruction of the cosmic web with simulated Euclid Deep spectroscopic samples|Euclid Collaboration et.al.|[2601.10709](https://arxiv.org/abs/2601.10709)|null|
 |2026-01-14|Efficient Camera-Controlled Video Generation of Static Scenes via Sparse Diffusion and 3D Rendering|Jieying Chen et.al.|[2601.09697](https://arxiv.org/abs/2601.09697)|null|
 |2026-01-14|SCE-SLAM: Scale-Consistent Monocular SLAM via Scene Coordinate Embeddings|Yuchen Wu et.al.|[2601.09665](https://arxiv.org/abs/2601.09665)|null|
 |2026-01-14|V-DPM: 4D Video Reconstruction with Dynamic Point Maps|Edgar Sucar et.al.|[2601.09499](https://arxiv.org/abs/2601.09499)|null|
-|2026-01-14|Affostruction: 3D Affordance Grounding with Generative Reconstruction|Chunghyun Park et.al.|[2601.09211](https://arxiv.org/abs/2601.09211)|null|
+|2026-01-14|Affostruction: 3D Affordance Grounding with Generative Reconstruction|Chunghyun Park et.al.|[2601.09211](https://arxiv.org/abs/2601.09211)|**[link](https://github.com/chrockey/Affostruction)**|
 |2026-01-15|SPARK: Scalable Real-Time Point Cloud Aggregation with Multi-View Self-Calibration|Chentian Sun et.al.|[2601.08414](https://arxiv.org/abs/2601.08414)|null|
 |2026-01-13|Second-order Gaussian directional derivative representations for image high-resolution corner detection|Dongbo Xie et.al.|[2601.08182](https://arxiv.org/abs/2601.08182)|null|
 |2026-01-13|ViewMorpher3D: A 3D-aware Diffusion Framework for Multi-Camera Novel View Synthesis in Autonomous Driving|Farhad G. Zanjani et.al.|[2601.07540](https://arxiv.org/abs/2601.07540)|null|
-|2026-01-12|HERE: Hierarchical Active Exploration of Radiance Field with Epistemic Uncertainty Minimization|Taekbeom Lee et.al.|[2601.07242](https://arxiv.org/abs/2601.07242)|null|
+|2026-01-12|HERE: Hierarchical Active Exploration of Radiance Field with Epistemic Uncertainty Minimization|Taekbeom Lee et.al.|[2601.07242](https://arxiv.org/abs/2601.07242)|**[link](https://github.com/Taekbum/here_planner)**|
 |2026-01-11|PRISM: Color-Stratified Point Cloud Sampling|Hansol Lim et.al.|[2601.06839](https://arxiv.org/abs/2601.06839)|[link](https://github.com/SUNY-MEC-MEIC-Lab/PRISM)|
 |2026-01-11|SARA: Scene-Aware Reconstruction Accelerator|Jee Won Lee et.al.|[2601.06831](https://arxiv.org/abs/2601.06831)|[link](https://github.com/SUNY-MEC-MEIC-Lab/SARA)|
 |2026-01-08|MoE3D: A Mixture-of-Experts Module for 3D Reconstruction|Zichen Wang et.al.|[2601.05208](https://arxiv.org/abs/2601.05208)|null|
