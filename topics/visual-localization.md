@@ -1,13 +1,19 @@
 # Visual Localization
 
-> Updated on 2026.11.30
+> Updated on 2026.12.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-11-25|Towards Closing the Performance Gap in Cross-Modal Place Recognition|Ofer Idan et.al.|[2611.34877](https://arxiv.org/abs/2611.34877)|null|
-|2026-11-25|Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans|Yifan Jin et.al.|[2611.34489](https://arxiv.org/abs/2611.34489)|null|
-|2026-11-17|Bits, Not Boxes: Label-Free Layer Selection for Visual Localization in VLMs|Haisheng Fu et.al.|[2611.23432](https://arxiv.org/abs/2611.23432)|null|
-|2026-11-17|PeriaTrace: Tooth-Level Grounding Diagnosis and Patient-Facing Explanations from Periapical Radiographs|Zhenhuan Zhou et.al.|[2611.23012](https://arxiv.org/abs/2611.23012)|null|
+|**2026-11-30**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
+|**2026-11-28**|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour et.al.|[2611.39084](https://arxiv.org/abs/2611.39084)|null|
+|**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
+|**2026-11-26**|**VGGT- $μ$ : Lightweight Relative Pose Regression at Scale**|Ludvig Dillén et.al.|[2611.36151](https://arxiv.org/abs/2611.36151)|**[link](https://github.com/davnords/VGGT-Mu)**|
+|**2026-11-26**|**LAPSE: An Egocentric Indoor Benchmark for Continual Visual Place Recognition across Scenes and Illumination**|Guangyu Li et.al.|[2611.35750](https://arxiv.org/abs/2611.35750)|null|
+|**2026-11-26**|**SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty**|Taisei Ando et.al.|[2611.35452](https://arxiv.org/abs/2611.35452)|null|
+|**2026-11-25**|**Towards Closing the Performance Gap in Cross-Modal Place Recognition**|Ofer Idan et.al.|[2611.34877](https://arxiv.org/abs/2611.34877)|null|
+|**2026-11-27**|**Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans**|Yifan Jin et.al.|[2611.34489](https://arxiv.org/abs/2611.34489)|null|
+|**2026-11-17**|**Bits, Not Boxes: Label-Free Layer Selection for Visual Localization in VLMs**|Haisheng Fu et.al.|[2611.23432](https://arxiv.org/abs/2611.23432)|null|
+|**2026-11-17**|**PeriaTrace: Tooth-Level Grounding Diagnosis and Patient-Facing Explanations from Periapical Radiographs**|Zhenhuan Zhou et.al.|[2611.23012](https://arxiv.org/abs/2611.23012)|null|
 |2026-11-17|EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement|Wenjing Tang et.al.|[2611.22506](https://arxiv.org/abs/2611.22506)|[link](https://github.com/WiniTang/EfficientVPR)|
 |2026-11-16|Beyond Appearance: Where Forest Visual Place Recognition Actually Fails|Blake Matheson et.al.|[2611.21996](https://arxiv.org/abs/2611.21996)|null|
 |2026-11-06|CRTrack-Cap: A New Benchmark for Cross-View Dense Video Object Captioning|Xiangqun Zhang et.al.|[2611.09617](https://arxiv.org/abs/2611.09617)|null|

@@ -1,9 +1,19 @@
 # Novel View Synthesis
 
-> Updated on 2026.11.30
+> Updated on 2026.12.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729](https://arxiv.org/abs/2611.41729)|**[link](https://github.com/chenhongjin811/NavCWM-Code)**|
+|**2026-11-30**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556](https://arxiv.org/abs/2611.40556)|null|
+|**2026-11-30**|**Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction**|Miguel Lemus et.al.|[2611.40342](https://arxiv.org/abs/2611.40342)|null|
+|**2026-11-29**|**TwinScape-GS: Virtual Flyovers for City-Scale Surface Reconstruction**|Tengkai Wang et.al.|[2611.39665](https://arxiv.org/abs/2611.39665)|null|
+|**2026-11-29**|**ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation**|Jingxing Li et.al.|[2611.39215](https://arxiv.org/abs/2611.39215)|**[link](https://github.com/skill-diver/ActPrune)**|
+|**2026-11-28**|**SimpleTet - A Simple Tetrahedral Mesh Representation for Novel View Synthesis**|Patrik Beliansky et.al.|[2611.39165](https://arxiv.org/abs/2611.39165)|null|
+|**2026-11-28**|**A Test-Time Solver for Uncertainty-Aware 4D Novel View Synthesis**|Miaowei Wang et.al.|[2611.39124](https://arxiv.org/abs/2611.39124)|null|
+|**2026-11-28**|**Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians**|Mahan Rafidashti et.al.|[2611.38675](https://arxiv.org/abs/2611.38675)|null|
+|**2026-11-27**|**GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images**|David Berger et.al.|[2611.37259](https://arxiv.org/abs/2611.37259)|null|
+|**2026-11-27**|**HABI-12K: A Synthetic Indoor World Dataset**|Sibo Wu et.al.|[2611.37118](https://arxiv.org/abs/2611.37118)|null|
 |2026-11-25|A Mesh for Every Moment|Roy Or-El et.al.|[2611.34939](https://arxiv.org/abs/2611.34939)|null|
 |2026-11-25|DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation|Agelos Kratimenos et.al.|[2611.34931](https://arxiv.org/abs/2611.34931)|null|
 |2026-11-25|WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion|Yuyang Yin et.al.|[2611.34810](https://arxiv.org/abs/2611.34810)|null|

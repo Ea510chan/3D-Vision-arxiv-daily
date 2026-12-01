@@ -1,9 +1,19 @@
 # World Model
 
-> Updated on 2026.11.30
+> Updated on 2026.12.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control**|Shu Han et.al.|[2611.41903](https://arxiv.org/abs/2611.41903)|null|
+|**2026-11-30**|**Reciprocal World Models: Mutual Refinement of Planning and Imagination**|Yifei Dong et.al.|[2611.41827](https://arxiv.org/abs/2611.41827)|null|
+|**2026-11-30**|**RoMA: VLM as Universal Robot Policy via Environment Scaling**|Siyuan Hu et.al.|[2611.41797](https://arxiv.org/abs/2611.41797)|null|
+|**2026-11-30**|**Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model**|Matthias Heyrman et.al.|[2611.41771](https://arxiv.org/abs/2611.41771)|null|
+|**2026-11-30**|**WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**|Chengzhi Wang et.al.|[2611.41757](https://arxiv.org/abs/2611.41757)|null|
+|**2026-11-30**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729](https://arxiv.org/abs/2611.41729)|null|
+|**2026-11-30**|**WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception**|Yutian Zhang et.al.|[2611.41697](https://arxiv.org/abs/2611.41697)|null|
+|**2026-11-30**|**RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience**|Jiaqi Li et.al.|[2611.41672](https://arxiv.org/abs/2611.41672)|null|
+|**2026-11-30**|**HoloMotion-2 Technical Report**|Liu Liu et.al.|[2611.41643](https://arxiv.org/abs/2611.41643)|null|
+|**2026-11-30**|**Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret**|Michele Viola et.al.|[2611.41627](https://arxiv.org/abs/2611.41627)|null|
 |2026-11-25|Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models|Simon Baur et.al.|[2611.34830](https://arxiv.org/abs/2611.34830)|null|
 |2026-11-25|Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models|Dezhi Luo et.al.|[2611.34813](https://arxiv.org/abs/2611.34813)|null|
 |2026-11-25|Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models|Ajmain Istiak Apon et.al.|[2611.34739](https://arxiv.org/abs/2611.34739)|null|

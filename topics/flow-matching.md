@@ -1,9 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.11.30
+> Updated on 2026.12.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions**|Tzu-Yuan Huang et.al.|[2611.41794](https://arxiv.org/abs/2611.41794)|null|
+|**2026-11-30**|**Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals**|Aditya Parameshwaran et.al.|[2611.41679](https://arxiv.org/abs/2611.41679)|null|
+|**2026-11-30**|**VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble**|Zhewen Hou et.al.|[2611.41660](https://arxiv.org/abs/2611.41660)|null|
+|**2026-11-30**|**FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion**|Savio Williams et.al.|[2611.41600](https://arxiv.org/abs/2611.41600)|null|
+|**2026-11-30**|**GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation**|Tianyu Liu et.al.|[2611.41524](https://arxiv.org/abs/2611.41524)|null|
+|**2026-11-30**|**DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space**|Davood Soleymanzadeh et.al.|[2611.41489](https://arxiv.org/abs/2611.41489)|null|
+|**2026-11-30**|**GlycoGen: Glycan Structure Prediction with Crystallizing Flows**|Romain Lacombe et.al.|[2611.40991](https://arxiv.org/abs/2611.40991)|null|
+|**2026-11-30**|**GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models**|Vidhi Agrawal et.al.|[2611.40869](https://arxiv.org/abs/2611.40869)|null|
+|**2026-11-30**|**FlowOpt Policy: Learning to Optimize Actions with Flows**|Augustinos D. Saravanos et.al.|[2611.40804](https://arxiv.org/abs/2611.40804)|null|
+|**2026-11-30**|**EZCAM: Data, Benchmark, and Policy for Embodied Photography**|Guanzhou Lan et.al.|[2611.40699](https://arxiv.org/abs/2611.40699)|null|
 |2026-11-25|PostMesh: Self-Rewarded Preference Post-Training for Flow-Based Artist Mesh Generation|Gihyun Kwon et.al.|[2611.34319](https://arxiv.org/abs/2611.34319)|null|
 |2026-11-25|Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies|Licheng Yang et.al.|[2611.34148](https://arxiv.org/abs/2611.34148)|null|
 |2026-11-25|AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting|Demin Yu et.al.|[2611.34101](https://arxiv.org/abs/2611.34101)|null|

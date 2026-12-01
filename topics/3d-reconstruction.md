@@ -1,9 +1,19 @@
 # 3D Reconstruction
 
-> Updated on 2026.11.30
+> Updated on 2026.12.01
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction**|Frano Rajič et.al.|[2611.41905](https://arxiv.org/abs/2611.41905)|null|
+|**2026-11-30**|**DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image**|I-Ting Tsai et.al.|[2611.41904](https://arxiv.org/abs/2611.41904)|null|
+|**2026-11-30**|**FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows**|Guy Levy et.al.|[2611.41893](https://arxiv.org/abs/2611.41893)|null|
+|**2026-11-30**|**Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography**|Yanan Liu et.al.|[2611.41753](https://arxiv.org/abs/2611.41753)|null|
+|**2026-11-30**|**Stable3R: Streaming 3D Reconstruction with Stable Geometric References**|Jincheng Xiong et.al.|[2611.41722](https://arxiv.org/abs/2611.41722)|null|
+|**2026-11-30**|**A Dataset and Benchmark for End-of-Life Desktop Disassembly**|Chang Liu et.al.|[2611.41449](https://arxiv.org/abs/2611.41449)|null|
+|**2026-11-30**|**Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models**|Jiale Xin et.al.|[2611.41374](https://arxiv.org/abs/2611.41374)|null|
+|**2026-11-30**|**CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction**|Ziyang Huang et.al.|[2611.41251](https://arxiv.org/abs/2611.41251)|null|
+|**2026-11-30**|**IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction**|Guanfeng Tang et.al.|[2611.41178](https://arxiv.org/abs/2611.41178)|null|
+|**2026-11-30**|**VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction**|Rui Xu et.al.|[2611.41137](https://arxiv.org/abs/2611.41137)|null|
 |2026-11-25|AnyCam: Anything Can Represent Camera for Video Generation|Weijie Lyu et.al.|[2611.34944](https://arxiv.org/abs/2611.34944)|null|
 |2026-11-25|MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References|Michael Baumgartner et.al.|[2611.34932](https://arxiv.org/abs/2611.34932)|null|
 |2026-11-25|WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion|Yuyang Yin et.al.|[2611.34810](https://arxiv.org/abs/2611.34810)|null|
