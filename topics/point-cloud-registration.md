@@ -1,6 +1,6 @@
 # Point Cloud Registration
 
-> Updated on 2026.12.01
+> Updated on 2026.12.06
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|

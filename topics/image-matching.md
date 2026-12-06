@@ -1,10 +1,15 @@
 # Image Matching
 
-> Updated on 2026.12.01
+> Updated on 2026.12.06
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-28**|**Keystone: Proper Refinement Matters More Than Accurate SfM Initialization**|Sithu Aung et.al.|[2611.39121](https://arxiv.org/abs/2611.39121)|**[link](https://github.com/sithu31296/keystone)**|
+|**2026-12-03**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](https://arxiv.org/abs/2612.05684)|null|
+|**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](https://arxiv.org/abs/2612.03910)|**[link](https://github.com/LittlePotatoW/microglue)**|
+|**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](https://arxiv.org/abs/2612.01372)|null|
+|**2026-12-01**|**Booster++: Structured Context Learning for Local Descriptor Enhancement**|Wenhao Lin et.al.|[2612.01161](https://arxiv.org/abs/2612.01161)|null|
+|**2026-12-01**|**UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation**|Soumitri Chattopadhyay et.al.|[2612.01001](https://arxiv.org/abs/2612.01001)|null|
+|**2026-11-28**|**Keystone: Proper Refinement Matters More Than Accurate SfM Initialization**|Sithu Aung et.al.|[2611.39121](https://arxiv.org/abs/2611.39121)|null|
 |**2026-11-26**|**BRIEF Parameter Analysis and the Colour Extension for Texture Classification**|Qinhao Wu et.al.|[2611.36688](https://arxiv.org/abs/2611.36688)|null|
 |**2026-11-26**|**HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance**|Fedor Zolotarev et.al.|[2611.36112](https://arxiv.org/abs/2611.36112)|null|
 |**2026-11-24**|**Learning Agent States for Latent Action Modeling**|Shaoan Xie et.al.|[2611.32017](https://arxiv.org/abs/2611.32017)|null|

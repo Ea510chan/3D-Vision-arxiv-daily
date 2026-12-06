@@ -1,9 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.12.01
+> Updated on 2026.12.06
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Ziqi Ye et.al.|[2612.06315](https://arxiv.org/abs/2612.06315)|null|
+|**2026-12-03**|**Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models**|Bofang Jia et.al.|[2612.06153](https://arxiv.org/abs/2612.06153)|null|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090](https://arxiv.org/abs/2612.06090)|null|
+|**2026-12-03**|**Flow-based Slice Sampling**|Anne Gierich et.al.|[2612.06030](https://arxiv.org/abs/2612.06030)|null|
+|**2026-12-03**|**Towards Training Your Language Flow Model from Scratch**|Adnen Abdessaied et.al.|[2612.06003](https://arxiv.org/abs/2612.06003)|null|
+|**2026-12-03**|**HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis**|Yayun Xu et.al.|[2612.05829](https://arxiv.org/abs/2612.05829)|null|
+|**2026-12-03**|**Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows**|Azmi Haider et.al.|[2612.05828](https://arxiv.org/abs/2612.05828)|null|
+|**2026-12-03**|**GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction**|Daniele Molino et.al.|[2612.05724](https://arxiv.org/abs/2612.05724)|null|
+|**2026-12-03**|**Flow-Matching-Based Wireless Video Transmission With Late-Information Integration**|Jingwen Fu et.al.|[2612.05718](https://arxiv.org/abs/2612.05718)|null|
+|**2026-12-03**|**Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing**|Sen Yan et.al.|[2612.05689](https://arxiv.org/abs/2612.05689)|null|
 |**2026-11-30**|**ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions**|Tzu-Yuan Huang et.al.|[2611.41794](https://arxiv.org/abs/2611.41794)|null|
 |**2026-11-30**|**Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals**|Aditya Parameshwaran et.al.|[2611.41679](https://arxiv.org/abs/2611.41679)|null|
 |**2026-11-30**|**VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble**|Zhewen Hou et.al.|[2611.41660](https://arxiv.org/abs/2611.41660)|null|

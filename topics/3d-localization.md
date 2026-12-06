@@ -1,11 +1,13 @@
 # 3D Localization
 
-> Updated on 2026.12.01
+> Updated on 2026.12.06
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching**|Haoze Chang et.al.|[2612.05240](https://arxiv.org/abs/2612.05240)|null|
+|**2026-12-02**|**DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders**|Krishna Sri Ipsit Mantri et.al.|[2612.03913](https://arxiv.org/abs/2612.03913)|null|
 |**2026-11-30**|**LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization**|Xiaoji Niu et.al.|[2611.41363](https://arxiv.org/abs/2611.41363)|null|
-|**2026-11-30**|**RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?**|Junhao Wu et.al.|[2611.41314](https://arxiv.org/abs/2611.41314)|**[link](https://github.com/JunhaoWu7/RIFT)**|
+|**2026-12-01**|**RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?**|Junhao Wu et.al.|[2611.41314](https://arxiv.org/abs/2611.41314)|null|
 |**2026-11-29**|**ReACE: Revisiting Local Descriptors for Accelerated Coordinate Encoding**|Yahav Vinokur et.al.|[2611.39514](https://arxiv.org/abs/2611.39514)|null|
 |**2026-11-27**|**ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference**|Jing Xu et.al.|[2611.36930](https://arxiv.org/abs/2611.36930)|null|
 |**2026-11-26**|**Synchronize or Reveal: Planning for Ambiguous LiDAR Localization**|Vincent Katter et.al.|[2611.35907](https://arxiv.org/abs/2611.35907)|null|
