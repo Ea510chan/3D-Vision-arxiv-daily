@@ -1,29 +1,29 @@
 # Flow Matching
 
-> Updated on 2026.12.06
+> Updated on 2026.12.07
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Ziqi Ye et.al.|[2612.06315](https://arxiv.org/abs/2612.06315)|null|
-|**2026-12-03**|**Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models**|Bofang Jia et.al.|[2612.06153](https://arxiv.org/abs/2612.06153)|null|
-|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090](https://arxiv.org/abs/2612.06090)|null|
-|**2026-12-03**|**Flow-based Slice Sampling**|Anne Gierich et.al.|[2612.06030](https://arxiv.org/abs/2612.06030)|null|
-|**2026-12-03**|**Towards Training Your Language Flow Model from Scratch**|Adnen Abdessaied et.al.|[2612.06003](https://arxiv.org/abs/2612.06003)|null|
-|**2026-12-03**|**HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis**|Yayun Xu et.al.|[2612.05829](https://arxiv.org/abs/2612.05829)|null|
-|**2026-12-03**|**Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows**|Azmi Haider et.al.|[2612.05828](https://arxiv.org/abs/2612.05828)|null|
-|**2026-12-03**|**GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction**|Daniele Molino et.al.|[2612.05724](https://arxiv.org/abs/2612.05724)|null|
-|**2026-12-03**|**Flow-Matching-Based Wireless Video Transmission With Late-Information Integration**|Jingwen Fu et.al.|[2612.05718](https://arxiv.org/abs/2612.05718)|null|
-|**2026-12-03**|**Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing**|Sen Yan et.al.|[2612.05689](https://arxiv.org/abs/2612.05689)|null|
-|**2026-11-30**|**ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions**|Tzu-Yuan Huang et.al.|[2611.41794](https://arxiv.org/abs/2611.41794)|null|
-|**2026-11-30**|**Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals**|Aditya Parameshwaran et.al.|[2611.41679](https://arxiv.org/abs/2611.41679)|null|
-|**2026-11-30**|**VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble**|Zhewen Hou et.al.|[2611.41660](https://arxiv.org/abs/2611.41660)|null|
-|**2026-11-30**|**FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion**|Savio Williams et.al.|[2611.41600](https://arxiv.org/abs/2611.41600)|null|
-|**2026-11-30**|**GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation**|Tianyu Liu et.al.|[2611.41524](https://arxiv.org/abs/2611.41524)|null|
-|**2026-11-30**|**DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space**|Davood Soleymanzadeh et.al.|[2611.41489](https://arxiv.org/abs/2611.41489)|null|
-|**2026-11-30**|**GlycoGen: Glycan Structure Prediction with Crystallizing Flows**|Romain Lacombe et.al.|[2611.40991](https://arxiv.org/abs/2611.40991)|null|
-|**2026-11-30**|**GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models**|Vidhi Agrawal et.al.|[2611.40869](https://arxiv.org/abs/2611.40869)|null|
-|**2026-11-30**|**FlowOpt Policy: Learning to Optimize Actions with Flows**|Augustinos D. Saravanos et.al.|[2611.40804](https://arxiv.org/abs/2611.40804)|null|
-|**2026-11-30**|**EZCAM: Data, Benchmark, and Policy for Embodied Photography**|Guanzhou Lan et.al.|[2611.40699](https://arxiv.org/abs/2611.40699)|null|
+|2026-12-03|ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation|Ziqi Ye et.al.|[2612.06315](https://arxiv.org/abs/2612.06315)|null|
+|2026-12-03|Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models|Bofang Jia et.al.|[2612.06153](https://arxiv.org/abs/2612.06153)|null|
+|2026-12-03|SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning|Haoxiang Ma et.al.|[2612.06090](https://arxiv.org/abs/2612.06090)|null|
+|2026-12-03|Flow-based Slice Sampling|Anne Gierich et.al.|[2612.06030](https://arxiv.org/abs/2612.06030)|null|
+|2026-12-03|Towards Training Your Language Flow Model from Scratch|Adnen Abdessaied et.al.|[2612.06003](https://arxiv.org/abs/2612.06003)|null|
+|2026-12-03|HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis|Yayun Xu et.al.|[2612.05829](https://arxiv.org/abs/2612.05829)|null|
+|2026-12-03|Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows|Azmi Haider et.al.|[2612.05828](https://arxiv.org/abs/2612.05828)|null|
+|2026-12-03|GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction|Daniele Molino et.al.|[2612.05724](https://arxiv.org/abs/2612.05724)|null|
+|2026-12-03|Flow-Matching-Based Wireless Video Transmission With Late-Information Integration|Jingwen Fu et.al.|[2612.05718](https://arxiv.org/abs/2612.05718)|null|
+|2026-12-03|Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing|Sen Yan et.al.|[2612.05689](https://arxiv.org/abs/2612.05689)|null|
+|2026-11-30|ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions|Tzu-Yuan Huang et.al.|[2611.41794](https://arxiv.org/abs/2611.41794)|null|
+|2026-11-30|Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals|Aditya Parameshwaran et.al.|[2611.41679](https://arxiv.org/abs/2611.41679)|null|
+|2026-11-30|VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble|Zhewen Hou et.al.|[2611.41660](https://arxiv.org/abs/2611.41660)|null|
+|2026-11-30|FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion|Savio Williams et.al.|[2611.41600](https://arxiv.org/abs/2611.41600)|null|
+|2026-11-30|GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation|Tianyu Liu et.al.|[2611.41524](https://arxiv.org/abs/2611.41524)|null|
+|2026-11-30|DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space|Davood Soleymanzadeh et.al.|[2611.41489](https://arxiv.org/abs/2611.41489)|null|
+|2026-11-30|GlycoGen: Glycan Structure Prediction with Crystallizing Flows|Romain Lacombe et.al.|[2611.40991](https://arxiv.org/abs/2611.40991)|null|
+|2026-11-30|GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models|Vidhi Agrawal et.al.|[2611.40869](https://arxiv.org/abs/2611.40869)|null|
+|2026-11-30|FlowOpt Policy: Learning to Optimize Actions with Flows|Augustinos D. Saravanos et.al.|[2611.40804](https://arxiv.org/abs/2611.40804)|null|
+|2026-11-30|EZCAM: Data, Benchmark, and Policy for Embodied Photography|Guanzhou Lan et.al.|[2611.40699](https://arxiv.org/abs/2611.40699)|null|
 |2026-11-25|PostMesh: Self-Rewarded Preference Post-Training for Flow-Based Artist Mesh Generation|Gihyun Kwon et.al.|[2611.34319](https://arxiv.org/abs/2611.34319)|null|
 |2026-11-25|Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies|Licheng Yang et.al.|[2611.34148](https://arxiv.org/abs/2611.34148)|null|
 |2026-11-25|AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting|Demin Yu et.al.|[2611.34101](https://arxiv.org/abs/2611.34101)|null|
@@ -58,9 +58,9 @@
 |2026-10-29|Learning developmental dynamics from lineage context|Gokul Gowri et.al.|[2610.40447](https://arxiv.org/abs/2610.40447)|null|
 |2026-10-29|Framework-Conditional Open Materials Generation|Maya M. Martirossyan et.al.|[2610.40443](https://arxiv.org/abs/2610.40443)|null|
 |2026-10-29|AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments|Xiaoyu Yang et.al.|[2610.40210](https://arxiv.org/abs/2610.40210)|null|
-|2026-10-29|SynthFaces: Balanced Large Scale Human Dataset|Sergey Karpukhin et.al.|[2610.40119](https://arxiv.org/abs/2610.40119)|**[link](https://github.com/ControlGenAI/SynthFaces)**|
+|2026-10-29|SynthFaces: Balanced Large Scale Human Dataset|Sergey Karpukhin et.al.|[2610.40119](https://arxiv.org/abs/2610.40119)|[link](https://github.com/ControlGenAI/SynthFaces)|
 |2026-10-29|SelfThinker: Self-Evolving Reasoning via Reliability-Verified Intrinsic Visual Thoughts|Zhangquan Chen et.al.|[2610.40115](https://arxiv.org/abs/2610.40115)|null|
-|2026-10-29|Coupled Guidance for Flow Matching|Mateo Clémente et.al.|[2610.40109](https://arxiv.org/abs/2610.40109)|**[link](https://github.com/Cashcoin123/Cashcoin123)**|
+|2026-10-29|Coupled Guidance for Flow Matching|Mateo Clémente et.al.|[2610.40109](https://arxiv.org/abs/2610.40109)|[link](https://github.com/Cashcoin123/Cashcoin123)|
 |2026-10-29|Learning Safe Flow Matching Robot Policies from Binary Feasibility Oracles|Jianming Ma et.al.|[2610.40075](https://arxiv.org/abs/2610.40075)|null|
 |2026-10-29|AegisFlow: Training-Free Non-Myopic Path-Safe Guided Flow Matching|Kunpeng Liu et.al.|[2610.39825](https://arxiv.org/abs/2610.39825)|null|
 |2026-10-29|MOSAIC-Flow: Orthogonal-Axis and Status-Conditioned Fusion for Missing-Sequence Completion in Brain Tumor MRI|Pengli Zhu et.al.|[2610.39534](https://arxiv.org/abs/2610.39534)|null|

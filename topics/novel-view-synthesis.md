@@ -1,29 +1,29 @@
 # Novel View Synthesis
 
-> Updated on 2026.12.06
+> Updated on 2026.12.07
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](https://arxiv.org/abs/2612.06322)|**[link](https://github.com/USTCPCS/CVPR2018_attention)**|
-|**2026-12-03**|**Diffusion-Based View Synthesis Revisited**|Jian Zhang et.al.|[2612.06207](https://arxiv.org/abs/2612.06207)|**[link](https://github.com/phai-lab/ViewNext)**|
-|**2026-12-03**|**Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence**|Zijian Zhang et.al.|[2612.06016](https://arxiv.org/abs/2612.06016)|null|
-|**2026-12-03**|**ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations**|Lian Fu et.al.|[2612.05011](https://arxiv.org/abs/2612.05011)|null|
-|**2026-12-03**|**Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis**|Jialiang Wang et.al.|[2612.04927](https://arxiv.org/abs/2612.04927)|null|
-|**2026-12-03**|**GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos**|Weiqi Zhang et.al.|[2612.04905](https://arxiv.org/abs/2612.04905)|**[link](https://github.com/weiqi-zhang/GAMMA)**|
-|**2026-12-03**|**AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations**|Qingshan Li et.al.|[2612.04781](https://arxiv.org/abs/2612.04781)|null|
-|**2026-12-03**|**Space between Views**|Gurutva Patle et.al.|[2612.04761](https://arxiv.org/abs/2612.04761)|null|
-|**2026-12-02**|**HOD: The Hyperspectral Object Dataset**|Enis Baty et.al.|[2612.04602](https://arxiv.org/abs/2612.04602)|null|
-|**2026-12-02**|**U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting**|Seungkwon Yang et.al.|[2612.04098](https://arxiv.org/abs/2612.04098)|null|
-|**2026-11-30**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729](https://arxiv.org/abs/2611.41729)|**[link](https://github.com/chenhongjin811/NavCWM-Code)**|
-|**2026-11-30**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556](https://arxiv.org/abs/2611.40556)|null|
-|**2026-11-30**|**Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction**|Miguel Lemus et.al.|[2611.40342](https://arxiv.org/abs/2611.40342)|null|
-|**2026-11-29**|**TwinScape-GS: Virtual Flyovers for City-Scale Surface Reconstruction**|Tengkai Wang et.al.|[2611.39665](https://arxiv.org/abs/2611.39665)|null|
-|**2026-11-29**|**ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation**|Jingxing Li et.al.|[2611.39215](https://arxiv.org/abs/2611.39215)|**[link](https://github.com/skill-diver/ActPrune)**|
-|**2026-11-28**|**SimpleTet - A Simple Tetrahedral Mesh Representation for Novel View Synthesis**|Patrik Beliansky et.al.|[2611.39165](https://arxiv.org/abs/2611.39165)|null|
-|**2026-11-28**|**A Test-Time Solver for Uncertainty-Aware 4D Novel View Synthesis**|Miaowei Wang et.al.|[2611.39124](https://arxiv.org/abs/2611.39124)|null|
-|**2026-11-28**|**Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians**|Mahan Rafidashti et.al.|[2611.38675](https://arxiv.org/abs/2611.38675)|null|
-|**2026-11-27**|**GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images**|David Berger et.al.|[2611.37259](https://arxiv.org/abs/2611.37259)|null|
-|**2026-11-27**|**HABI-12K: A Synthetic Indoor World Dataset**|Sibo Wu et.al.|[2611.37118](https://arxiv.org/abs/2611.37118)|null|
+|2026-12-03|Agentic Geometric Perception|Seokju Cho et.al.|[2612.06322](https://arxiv.org/abs/2612.06322)|[link](https://github.com/USTCPCS/CVPR2018_attention)|
+|2026-12-03|Diffusion-Based View Synthesis Revisited|Jian Zhang et.al.|[2612.06207](https://arxiv.org/abs/2612.06207)|[link](https://github.com/phai-lab/ViewNext)|
+|2026-12-03|Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence|Zijian Zhang et.al.|[2612.06016](https://arxiv.org/abs/2612.06016)|null|
+|2026-12-03|ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations|Lian Fu et.al.|[2612.05011](https://arxiv.org/abs/2612.05011)|null|
+|2026-12-03|Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis|Jialiang Wang et.al.|[2612.04927](https://arxiv.org/abs/2612.04927)|null|
+|2026-12-03|GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos|Weiqi Zhang et.al.|[2612.04905](https://arxiv.org/abs/2612.04905)|[link](https://github.com/weiqi-zhang/GAMMA)|
+|2026-12-03|AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations|Qingshan Li et.al.|[2612.04781](https://arxiv.org/abs/2612.04781)|null|
+|2026-12-03|Space between Views|Gurutva Patle et.al.|[2612.04761](https://arxiv.org/abs/2612.04761)|null|
+|2026-12-02|HOD: The Hyperspectral Object Dataset|Enis Baty et.al.|[2612.04602](https://arxiv.org/abs/2612.04602)|null|
+|2026-12-02|U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting|Seungkwon Yang et.al.|[2612.04098](https://arxiv.org/abs/2612.04098)|null|
+|2026-11-30|Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering|Hongjin Chen et.al.|[2611.41729](https://arxiv.org/abs/2611.41729)|[link](https://github.com/chenhongjin811/NavCWM-Code)|
+|2026-11-30|DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes|Jiayi Xu et.al.|[2611.40556](https://arxiv.org/abs/2611.40556)|null|
+|2026-11-30|Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction|Miguel Lemus et.al.|[2611.40342](https://arxiv.org/abs/2611.40342)|null|
+|2026-11-29|TwinScape-GS: Virtual Flyovers for City-Scale Surface Reconstruction|Tengkai Wang et.al.|[2611.39665](https://arxiv.org/abs/2611.39665)|null|
+|2026-11-29|ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation|Jingxing Li et.al.|[2611.39215](https://arxiv.org/abs/2611.39215)|[link](https://github.com/skill-diver/ActPrune)|
+|2026-11-28|SimpleTet - A Simple Tetrahedral Mesh Representation for Novel View Synthesis|Patrik Beliansky et.al.|[2611.39165](https://arxiv.org/abs/2611.39165)|null|
+|2026-11-28|A Test-Time Solver for Uncertainty-Aware 4D Novel View Synthesis|Miaowei Wang et.al.|[2611.39124](https://arxiv.org/abs/2611.39124)|null|
+|2026-11-28|Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians|Mahan Rafidashti et.al.|[2611.38675](https://arxiv.org/abs/2611.38675)|null|
+|2026-11-27|GTR-Mesh: Geometry-Texture-Ready Mesh Reconstruction from Multiview Images|David Berger et.al.|[2611.37259](https://arxiv.org/abs/2611.37259)|null|
+|2026-11-27|HABI-12K: A Synthetic Indoor World Dataset|Sibo Wu et.al.|[2611.37118](https://arxiv.org/abs/2611.37118)|null|
 |2026-11-25|A Mesh for Every Moment|Roy Or-El et.al.|[2611.34939](https://arxiv.org/abs/2611.34939)|null|
 |2026-11-25|DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation|Agelos Kratimenos et.al.|[2611.34931](https://arxiv.org/abs/2611.34931)|null|
 |2026-11-25|WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion|Yuyang Yin et.al.|[2611.34810](https://arxiv.org/abs/2611.34810)|null|
@@ -64,7 +64,7 @@
 |2026-10-20|Geometry Regularization for Vanilla NeRF via Self-Supervised Cross-Ray Consistency|Zongji Wang et.al.|[2610.27776](https://arxiv.org/abs/2610.27776)|null|
 |2026-10-19|Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention|Lejia Ye et.al.|[2610.25887](https://arxiv.org/abs/2610.25887)|null|
 |2026-10-18|Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion|Yushi Lan et.al.|[2610.25276](https://arxiv.org/abs/2610.25276)|null|
-|2026-09-24|Towards Practical Compression of 3D Gaussian Splatting|Pengpeng Yu et.al.|[2609.30245](https://arxiv.org/abs/2609.30245)|**[link](https://github.com/pengpeng-yu/COSA-GS)**|
+|2026-09-24|Towards Practical Compression of 3D Gaussian Splatting|Pengpeng Yu et.al.|[2609.30245](https://arxiv.org/abs/2609.30245)|[link](https://github.com/pengpeng-yu/COSA-GS)|
 |2026-09-24|M3GD: Multi-Modal Multi-View Geometric Diffusion for Camera--LiDAR Novel View Synthesis|Yang Zhou et.al.|[2609.30056](https://arxiv.org/abs/2609.30056)|null|
 |2026-09-24|From Scattered Gaussians to Structured Maps: Efficient Gaussian Splatting Coding via Dual-phase Morton Sorting|Bolin Chen et.al.|[2609.29041](https://arxiv.org/abs/2609.29041)|null|
 |2026-09-23|InfiNoVA: Infinite Novel View Augmentation for Viewpoint Invariant Robot Policies|Sai Puneeth Reddy Gottam et.al.|[2609.27734](https://arxiv.org/abs/2609.27734)|null|
@@ -83,7 +83,7 @@
 |2026-09-09|View-Structured Conformal Prediction for 3D Gaussian Splatting|Junzheng Chu et.al.|[2609.10307](https://arxiv.org/abs/2609.10307)|null|
 |2026-09-09|LinearMask-GS: Stable-Mask Importance Pruning for Compact 3D Gaussian Splatting|Donghun Ryu et.al.|[2609.10095](https://arxiv.org/abs/2609.10095)|null|
 |2026-09-14|RealSimLoop: Online Real-to-Sim Adaptation via Differentiable Reduced-Order Simulation with Vision Feedback|Zhihao Cen et.al.|[2609.09828](https://arxiv.org/abs/2609.09828)|null|
-|2026-09-08|Learning Global Camera Poses from Noisy View-Graphs for Structure from Motion|Fadi Khatib et.al.|[2609.09491](https://arxiv.org/abs/2609.09491)|**[link](https://github.com/FadiKhatib/vgpa)**|
+|2026-09-08|Learning Global Camera Poses from Noisy View-Graphs for Structure from Motion|Fadi Khatib et.al.|[2609.09491](https://arxiv.org/abs/2609.09491)|[link](https://github.com/FadiKhatib/vgpa)|
 |2026-07-09|On the Design of Mixture-of-Experts for Dynamic Gaussian Splatting|In-Hwan Jin et.al.|[2607.08250](https://arxiv.org/abs/2607.08250)|[link](https://github.com/cvsp-lab/MoDE)|
 |2026-07-09|LightCrafter: PBR-Conditioned Video Diffusion Refinement for Controllable and Consistent Relighting|Zixin Guo et.al.|[2607.08016](https://arxiv.org/abs/2607.08016)|null|
 |2026-07-08|GeoGS-SLAM: Geometry-Only Gaussian Splatting for Dense Monocular SLAM|Lipu Zhou et.al.|[2607.07452](https://arxiv.org/abs/2607.07452)|null|
@@ -153,7 +153,7 @@
 |2026-05-20|Latent Dynamics for Full Body Avatar Animation|Shichong Peng et.al.|[2605.21478](https://arxiv.org/abs/2605.21478)|null|
 |2026-05-20|Towards Physically Consistent 4D Scene Reconstruction for Closed-loop Autonomous Driving Simulation|Bowyn Tan et.al.|[2605.21032](https://arxiv.org/abs/2605.21032)|null|
 |2026-05-19|Feed-Forward Gaussian Splatting from Sparse Aerial Views|Dongli Wu et.al.|[2605.19949](https://arxiv.org/abs/2605.19949)|null|
-|2026-05-19|Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images|Matias Turkulainen et.al.|[2605.19656](https://arxiv.org/abs/2605.19656)|**[link](https://github.com/nianticspatial/cross-view-splatter)**|
+|2026-05-19|Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images|Matias Turkulainen et.al.|[2605.19656](https://arxiv.org/abs/2605.19656)|[link](https://github.com/nianticspatial/cross-view-splatter)|
 |2026-05-18|PIXLRelight: Controllable Relighting via Intrinsic Conditioning|Miguel Farinha et.al.|[2605.18735](https://arxiv.org/abs/2605.18735)|null|
 |2026-05-18|Resolving Representation Ambiguity in Feedforward Novel View Synthesis Transformer via Semantic-Spatial Decoupling|Yihang Wu et.al.|[2605.18599](https://arxiv.org/abs/2605.18599)|null|
 |2026-05-18|3D Skew Gaussian Splatting with Any Camera Trajectory Visualization Engine|Beizhen Zhao et.al.|[2605.18334](https://arxiv.org/abs/2605.18334)|null|
@@ -169,7 +169,7 @@
 |2026-05-12|PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization|Yanan Zhou et.al.|[2605.12144](https://arxiv.org/abs/2605.12144)|null|
 |2026-05-13|MoCam: Unified Novel View Synthesis via Structured Denoising Dynamics|Haofeng Liu et.al.|[2605.12119](https://arxiv.org/abs/2605.12119)|null|
 |2026-05-12|PD-4DGS:Progressive Decomposition of 4D Gaussian Splatting for Bandwidth-Adaptive Dynamic Scene Streaming|Jiachen Li et.al.|[2605.11427](https://arxiv.org/abs/2605.11427)|null|
-|2026-05-12|3D-Belief: Embodied Belief Inference via Generative 3D World Modeling|Yifan Yin et.al.|[2605.11367](https://arxiv.org/abs/2605.11367)|**[link](https://github.com/Ufere/Assingment_1)**|
+|2026-05-12|3D-Belief: Embodied Belief Inference via Generative 3D World Modeling|Yifan Yin et.al.|[2605.11367](https://arxiv.org/abs/2605.11367)|[link](https://github.com/Ufere/Assingment_1)|
 |2026-05-08|Differentiable Ray Tracing with Gaussians for Unified Radio Propagation Simulation and View Synthesis|Niklas Vaara et.al.|[2605.07781](https://arxiv.org/abs/2605.07781)|null|
 |2026-05-08|SplatWeaver: Learning to Allocate Gaussian Primitives for Generalizable Novel View Synthesis|Yecong Wan et.al.|[2605.07287](https://arxiv.org/abs/2605.07287)|null|
 |2026-05-07|Relit-LiVE: Relight Video by Jointly Learning Environment Video|Weiqing Xiao et.al.|[2605.06658](https://arxiv.org/abs/2605.06658)|[link](https://github.com/zhuxing0/Relit-LiVE)|

@@ -1,19 +1,19 @@
 # SLAM
 
-> Updated on 2026.12.06
+> Updated on 2026.12.07
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-25**|**GeoSCope: Grounded, Stable and Controllable Driving World Models**|Marius Kästingschäfer et.al.|[2611.41463](https://arxiv.org/abs/2611.41463)|null|
-|**2026-11-30**|**FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry**|Haoda Zhu et.al.|[2611.40722](https://arxiv.org/abs/2611.40722)|null|
-|**2026-11-28**|**5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview**|Benjamin Kiefer et.al.|[2611.38779](https://arxiv.org/abs/2611.38779)|null|
-|**2026-11-28**|**Double-Bounce Multi-Type Landmarks Batch Radio SLAM via MCMC and Graph-Based Optimization**|Zhibo Duan et.al.|[2611.38662](https://arxiv.org/abs/2611.38662)|null|
-|**2026-11-27**|**SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM**|Yingyu Wang et.al.|[2611.38137](https://arxiv.org/abs/2611.38137)|null|
-|**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
-|**2026-11-27**|**Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM**|Phuc Nguyen Xuan et.al.|[2611.37444](https://arxiv.org/abs/2611.37444)|null|
-|**2026-11-26**|**StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos**|Kerui Ren et.al.|[2611.36203](https://arxiv.org/abs/2611.36203)|null|
-|**2026-11-25**|**$S^3$ : Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM**|Karthik Shaji et.al.|[2611.35174](https://arxiv.org/abs/2611.35174)|null|
-|**2026-11-25**|**CADENCE: Sensor-GroundedWorld-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction**|Reshad Ul Karim et.al.|[2611.34549](https://arxiv.org/abs/2611.34549)|null|
+|2026-11-25|GeoSCope: Grounded, Stable and Controllable Driving World Models|Marius Kästingschäfer et.al.|[2611.41463](https://arxiv.org/abs/2611.41463)|null|
+|2026-11-30|FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry|Haoda Zhu et.al.|[2611.40722](https://arxiv.org/abs/2611.40722)|null|
+|2026-11-28|5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview|Benjamin Kiefer et.al.|[2611.38779](https://arxiv.org/abs/2611.38779)|null|
+|2026-11-28|Double-Bounce Multi-Type Landmarks Batch Radio SLAM via MCMC and Graph-Based Optimization|Zhibo Duan et.al.|[2611.38662](https://arxiv.org/abs/2611.38662)|null|
+|2026-11-27|SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM|Yingyu Wang et.al.|[2611.38137](https://arxiv.org/abs/2611.38137)|null|
+|2026-11-27|Localization Is Sufficient for GPS-Denied Aerial Navigation|Rukai Gao et.al.|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
+|2026-11-27|Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM|Phuc Nguyen Xuan et.al.|[2611.37444](https://arxiv.org/abs/2611.37444)|null|
+|2026-11-26|StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos|Kerui Ren et.al.|[2611.36203](https://arxiv.org/abs/2611.36203)|null|
+|2026-11-25| $S^3$ : Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM|Karthik Shaji et.al.|[2611.35174](https://arxiv.org/abs/2611.35174)|null|
+|2026-11-25|CADENCE: Sensor-GroundedWorld-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction|Reshad Ul Karim et.al.|[2611.34549](https://arxiv.org/abs/2611.34549)|null|
 |2026-11-25|End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation|Simone Nascivera et.al.|[2611.34046](https://arxiv.org/abs/2611.34046)|null|
 |2026-11-24|SpatialArena: Where Do Geometric Foundation Models Stand?|Yu Chen et.al.|[2611.32816](https://arxiv.org/abs/2611.32816)|null|
 |2026-11-24|Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation|Itai Mizlish et.al.|[2611.32718](https://arxiv.org/abs/2611.32718)|[link](https://github.com/itaim18/DANIEL)|
@@ -187,7 +187,7 @@
 |2026-04-27|OpenPodcar2: a robust, ROS2 vehicle for self-driving research|Rakshit Soni et.al.|[2604.24242](https://arxiv.org/abs/2604.24242)|null|
 |2026-04-27|Event-based SLAM Benchmark for High-Speed Maneuvers|Sheng Zhong et.al.|[2604.24033](https://arxiv.org/abs/2604.24033)|null|
 |2026-04-24|Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH): A Benchmark Suite for Perception in the Railway Domain|Annika Bätz et.al.|[2604.22507](https://arxiv.org/abs/2604.22507)|null|
-|2026-04-24|Holo360D: A Large-Scale Real-World Dataset with Continuous Trajectories for Advancing Panoramic 3D Reconstruction and Beyond|Jing Ou et.al.|[2604.22482](https://arxiv.org/abs/2604.22482)|null|
+|2026-04-24|Holo360D: A Large-Scale Real-World Dataset with Continuous Trajectories for Advancing Panoramic 3D Reconstruction and Beyond|Jing Ou et.al.|[2604.22482](https://arxiv.org/abs/2604.22482)|**[link](https://github.com/Jou719/Holo360D)**|
 |2026-04-24|PoseFM: Relative Camera Pose Estimation Through Flow Matching|Dominik Kuczkowski et.al.|[2604.22350](https://arxiv.org/abs/2604.22350)|[link](https://github.com/helsinki-sda-group/posefm)|
 |2026-04-15|RadarSplat-RIO: Indoor Radar-Inertial Odometry with Gaussian Splatting-Based Radar Bundle Adjustment|Pou-Chun Kung et.al.|[2604.13492](https://arxiv.org/abs/2604.13492)|null|
 |2026-04-09|TinyDEVO: Deep Event-based Visual Odometry on Ultra-low-power Multi-core Microcontrollers|Alessandro Marchei et.al.|[2604.08060](https://arxiv.org/abs/2604.08060)|null|

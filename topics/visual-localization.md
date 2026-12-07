@@ -1,25 +1,25 @@
 # Visual Localization
 
-> Updated on 2026.12.06
+> Updated on 2026.12.07
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|null|
-|**2026-12-03**|**Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
-|**2026-12-03**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|**[link](https://github.com/tum-vision/OrthoSLAM)**|
-|**2026-12-01**|**Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**|Zhenyu Li et.al.|[2612.01396](https://arxiv.org/abs/2612.01396)|null|
-|**2026-12-01**|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh et.al.|[2612.01170](https://arxiv.org/abs/2612.01170)|null|
-|**2026-11-27**|**Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight**|Yusuf Günel et.al.|[2612.00042](https://arxiv.org/abs/2612.00042)|null|
-|**2026-12-01**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
-|**2026-11-28**|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour et.al.|[2611.39084](https://arxiv.org/abs/2611.39084)|null|
-|**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
-|**2026-11-26**|**VGGT- $μ$ : Lightweight Relative Pose Regression at Scale**|Ludvig Dillén et.al.|[2611.36151](https://arxiv.org/abs/2611.36151)|null|
-|**2026-11-26**|**LAPSE: An Egocentric Indoor Benchmark for Continual Visual Place Recognition across Scenes and Illumination**|Guangyu Li et.al.|[2611.35750](https://arxiv.org/abs/2611.35750)|null|
-|**2026-11-26**|**SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty**|Taisei Ando et.al.|[2611.35452](https://arxiv.org/abs/2611.35452)|null|
-|**2026-11-25**|**Towards Closing the Performance Gap in Cross-Modal Place Recognition**|Ofer Idan et.al.|[2611.34877](https://arxiv.org/abs/2611.34877)|null|
-|**2026-11-27**|**Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans**|Yifan Jin et.al.|[2611.34489](https://arxiv.org/abs/2611.34489)|null|
-|**2026-11-17**|**Bits, Not Boxes: Label-Free Layer Selection for Visual Localization in VLMs**|Haisheng Fu et.al.|[2611.23432](https://arxiv.org/abs/2611.23432)|null|
-|**2026-11-17**|**PeriaTrace: Tooth-Level Grounding Diagnosis and Patient-Facing Explanations from Periapical Radiographs**|Zhenhuan Zhou et.al.|[2611.23012](https://arxiv.org/abs/2611.23012)|null|
+|2026-12-03|CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|null|
+|2026-12-03|Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
+|2026-12-03|OrthoSLAM: Aerial Localization and Mapping without a Surface Model|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|[link](https://github.com/tum-vision/OrthoSLAM)|
+|2026-12-01|Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning|Zhenyu Li et.al.|[2612.01396](https://arxiv.org/abs/2612.01396)|null|
+|2026-12-01|USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting|Thanh Nguyen Canh et.al.|[2612.01170](https://arxiv.org/abs/2612.01170)|null|
+|2026-11-27|Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight|Yusuf Günel et.al.|[2612.00042](https://arxiv.org/abs/2612.00042)|null|
+|2026-12-01|Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation|Zekai Li et.al.|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
+|2026-11-28|DescOver: Descriptor Overlap Leaks the Image|Simona Kocour et.al.|[2611.39084](https://arxiv.org/abs/2611.39084)|null|
+|2026-11-27|Localization Is Sufficient for GPS-Denied Aerial Navigation|Rukai Gao et.al.|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
+|2026-11-26|VGGT- $μ$ : Lightweight Relative Pose Regression at Scale|Ludvig Dillén et.al.|[2611.36151](https://arxiv.org/abs/2611.36151)|null|
+|2026-11-26|LAPSE: An Egocentric Indoor Benchmark for Continual Visual Place Recognition across Scenes and Illumination|Guangyu Li et.al.|[2611.35750](https://arxiv.org/abs/2611.35750)|null|
+|2026-11-26|SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty|Taisei Ando et.al.|[2611.35452](https://arxiv.org/abs/2611.35452)|null|
+|2026-11-25|Towards Closing the Performance Gap in Cross-Modal Place Recognition|Ofer Idan et.al.|[2611.34877](https://arxiv.org/abs/2611.34877)|null|
+|2026-11-27|Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans|Yifan Jin et.al.|[2611.34489](https://arxiv.org/abs/2611.34489)|null|
+|2026-11-17|Bits, Not Boxes: Label-Free Layer Selection for Visual Localization in VLMs|Haisheng Fu et.al.|[2611.23432](https://arxiv.org/abs/2611.23432)|null|
+|2026-11-17|PeriaTrace: Tooth-Level Grounding Diagnosis and Patient-Facing Explanations from Periapical Radiographs|Zhenhuan Zhou et.al.|[2611.23012](https://arxiv.org/abs/2611.23012)|null|
 |2026-11-17|EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement|Wenjing Tang et.al.|[2611.22506](https://arxiv.org/abs/2611.22506)|[link](https://github.com/WiniTang/EfficientVPR)|
 |2026-11-16|Beyond Appearance: Where Forest Visual Place Recognition Actually Fails|Blake Matheson et.al.|[2611.21996](https://arxiv.org/abs/2611.21996)|null|
 |2026-11-06|CRTrack-Cap: A New Benchmark for Cross-View Dense Video Object Captioning|Xiangqun Zhang et.al.|[2611.09617](https://arxiv.org/abs/2611.09617)|null|
@@ -113,14 +113,14 @@
 |2026-05-27|SAFEVPR: Patch-Based Conformal Verification for Safe Cross-Condition Sequence Visual Place Recognition|Ha Sier et.al.|[2605.28048](https://arxiv.org/abs/2605.28048)|null|
 |2026-05-20|MM-Conv: A Multimodal Dataset and Benchmark for Context-Aware Grounding in 3D Dialogue|Anna Deichler et.al.|[2605.21796](https://arxiv.org/abs/2605.21796)|null|
 |2026-05-19|Faster or Stronger: Towards Flexible Visual Place Recognition via Weighted Aggregation and Token Pruning|Zichao Zeng et.al.|[2605.20551](https://arxiv.org/abs/2605.20551)|null|
-|2026-05-19|Depth2Pose: A Pose-Based Benchmark for Monocular Depth Estimation without Ground-Truth Depth|Viktor Kocur et.al.|[2605.19797](https://arxiv.org/abs/2605.19797)|null|
+|2026-05-19|Depth2Pose: A Pose-Based Benchmark for Monocular Depth Estimation without Ground-Truth Depth|Viktor Kocur et.al.|[2605.19797](https://arxiv.org/abs/2605.19797)|**[link](https://github.com/kocurvik/depth2pose)**|
 |2026-05-19|KappaPlace: Learning Hyperspherical Uncertainty for Visual Place Recognition via Prototype-Anchored Supervision|Maya Yanko et.al.|[2605.19435](https://arxiv.org/abs/2605.19435)|null|
 |2026-05-18|Imaging Hidden Objects with Consumer LiDAR via Motion Induced Sampling|Siddharth Somasundaram et.al.|[2605.17865](https://arxiv.org/abs/2605.17865)|null|
 |2026-05-18|Efficient Sparse-to-Dense Visual Localization via Compact Gaussian Scene Representation and Accelerated Dense Pose Estimation|Zizhuo Li et.al.|[2605.17777](https://arxiv.org/abs/2605.17777)|null|
 |2026-05-15|SeamCam: Quantifying Seamless Camouflage via Multi-Cue Visual Detectability|Amin Karimi Monsefi et.al.|[2605.16515](https://arxiv.org/abs/2605.16515)|null|
 |2026-05-12|PoseCompass: Intelligent Synthetic Pose Selection for Visual Localization|Yanan Zhou et.al.|[2605.12144](https://arxiv.org/abs/2605.12144)|null|
-|2026-05-08|Disambiguating 2D-3D Correspondences in Gaussian Splatting-based Feature Fields for Visual Localization|Miso Lee et.al.|[2605.07351](https://arxiv.org/abs/2605.07351)|null|
-|2026-05-06|ULF-Loc: Unbiased Landmark Feature for Robust Visual Localization with 3D Gaussian Splatting|Yingdong Gu et.al.|[2605.04730](https://arxiv.org/abs/2605.04730)|null|
+|2026-05-08|Disambiguating 2D-3D Correspondences in Gaussian Splatting-based Feature Fields for Visual Localization|Miso Lee et.al.|[2605.07351](https://arxiv.org/abs/2605.07351)|**[link](https://github.com/misoleekr/SplitGS-Loc)**|
+|2026-05-06|ULF-Loc: Unbiased Landmark Feature for Robust Visual Localization with 3D Gaussian Splatting|Yingdong Gu et.al.|[2605.04730](https://arxiv.org/abs/2605.04730)|**[link](https://github.com/Cyril-gyd/ULF-Loc)**|
 |2026-05-01|Depth-Guided Privacy-Preserving Visual Localization Using 3D Sphere Clouds|Heejoon Moon et.al.|[2605.00562](https://arxiv.org/abs/2605.00562)|null|
 |2026-05-01|MSACT: Multistage Spatial Alignment for Stable Low-Latency Fine Manipulation|Xianbo Cai et.al.|[2605.00475](https://arxiv.org/abs/2605.00475)|null|
 |2026-04-29|AirZoo: A Unified Large-Scale Dataset for Grounding Aerial Geometric 3D Vision|Xiaoya Cheng et.al.|[2604.26567](https://arxiv.org/abs/2604.26567)|[link](https://github.com/nudt-sawlab/AirZoo)|
