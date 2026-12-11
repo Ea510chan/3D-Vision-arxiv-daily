@@ -1,6 +1,6 @@
 # SLAM
 
-> Updated on 2026.12.07
+> Updated on 2026.12.11
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|

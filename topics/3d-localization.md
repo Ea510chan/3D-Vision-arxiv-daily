@@ -1,18 +1,19 @@
 # 3D Localization
 
-> Updated on 2026.12.07
+> Updated on 2026.12.11
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-03|Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching|Haoze Chang et.al.|[2612.05240](https://arxiv.org/abs/2612.05240)|null|
-|2026-12-02|DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders|Krishna Sri Ipsit Mantri et.al.|[2612.03913](https://arxiv.org/abs/2612.03913)|null|
-|2026-11-30|LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization|Xiaoji Niu et.al.|[2611.41363](https://arxiv.org/abs/2611.41363)|null|
-|2026-12-01|RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?|Junhao Wu et.al.|[2611.41314](https://arxiv.org/abs/2611.41314)|null|
-|2026-11-29|ReACE: Revisiting Local Descriptors for Accelerated Coordinate Encoding|Yahav Vinokur et.al.|[2611.39514](https://arxiv.org/abs/2611.39514)|null|
-|2026-11-27|ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference|Jing Xu et.al.|[2611.36930](https://arxiv.org/abs/2611.36930)|null|
-|2026-11-26|Synchronize or Reveal: Planning for Ambiguous LiDAR Localization|Vincent Katter et.al.|[2611.35907](https://arxiv.org/abs/2611.35907)|null|
-|2026-11-25|An Image Detectability Field as a Viewpoint Utility for 2D-3D Localization in Sparse Maps|Han Sun et.al.|[2611.34139](https://arxiv.org/abs/2611.34139)|null|
-|2026-11-24|VG-GP: Uncertainty-Gated Visuo-Geometric Memory for Negative-Transfer-Resistant Grasp Adaptation|Yonglong Zhang et.al.|[2611.31826](https://arxiv.org/abs/2611.31826)|null|
+|**2026-12-07**|**e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents**|Bohua Zhang et.al.|[2612.10501](https://arxiv.org/abs/2612.10501)|null|
+|**2026-12-03**|**Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching**|Haoze Chang et.al.|[2612.05240](https://arxiv.org/abs/2612.05240)|null|
+|**2026-12-02**|**DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders**|Krishna Sri Ipsit Mantri et.al.|[2612.03913](https://arxiv.org/abs/2612.03913)|null|
+|**2026-11-30**|**LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization**|Xiaoji Niu et.al.|[2611.41363](https://arxiv.org/abs/2611.41363)|null|
+|**2026-12-01**|**RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?**|Junhao Wu et.al.|[2611.41314](https://arxiv.org/abs/2611.41314)|null|
+|**2026-11-29**|**ReACE: Revisiting Local Descriptors for Accelerated Coordinate Encoding**|Yahav Vinokur et.al.|[2611.39514](https://arxiv.org/abs/2611.39514)|null|
+|**2026-11-27**|**ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference**|Jing Xu et.al.|[2611.36930](https://arxiv.org/abs/2611.36930)|null|
+|**2026-11-26**|**Synchronize or Reveal: Planning for Ambiguous LiDAR Localization**|Vincent Katter et.al.|[2611.35907](https://arxiv.org/abs/2611.35907)|null|
+|**2026-11-25**|**An Image Detectability Field as a Viewpoint Utility for 2D-3D Localization in Sparse Maps**|Han Sun et.al.|[2611.34139](https://arxiv.org/abs/2611.34139)|null|
+|**2026-11-24**|**VG-GP: Uncertainty-Gated Visuo-Geometric Memory for Negative-Transfer-Resistant Grasp Adaptation**|Yonglong Zhang et.al.|[2611.31826](https://arxiv.org/abs/2611.31826)|null|
 |2026-11-21|LoKiTO: Local Kinodynamic Trajectory Optimization for UAVs based on Memory-Efficient Neural Distance Fields|Guillermo Gil-Garcia et.al.|[2611.28438](https://arxiv.org/abs/2611.28438)|null|
 |2026-11-16|Vision-Language Grounded Semantic Navigation for Autonomous Mobile Robots|Ravindran Vasoor Saravanan et.al.|[2611.20558](https://arxiv.org/abs/2611.20558)|null|
 |2026-11-14|Long-Horizon Causal Inertial Odometry in Multistory Buildings|Tianzi Zhang et.al.|[2611.19387](https://arxiv.org/abs/2611.19387)|null|

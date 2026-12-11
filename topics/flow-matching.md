@@ -1,9 +1,19 @@
 # Flow Matching
 
-> Updated on 2026.12.07
+> Updated on 2026.12.11
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](https://arxiv.org/abs/2612.17346)|null|
+|**2026-12-10**|**Learning Acoustic Scene Decomposition**|Yiduo Hao et.al.|[2612.17263](https://arxiv.org/abs/2612.17263)|null|
+|**2026-12-10**|**Which SDE Does Bridge Matching Learn from Time Series?**|Onno Pfohl et.al.|[2612.17252](https://arxiv.org/abs/2612.17252)|null|
+|**2026-12-10**|**Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching**|Adhiraj Banerjee et.al.|[2612.17207](https://arxiv.org/abs/2612.17207)|null|
+|**2026-12-10**|**Energy-Guided Functional Flow Matching for Soliton Generation**|Alfredo Padilla-Loyola et.al.|[2612.17043](https://arxiv.org/abs/2612.17043)|null|
+|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Diyuan Hou et.al.|[2612.17024](https://arxiv.org/abs/2612.17024)|null|
+|**2026-12-10**|**CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models**|Tiankuo Hou et.al.|[2612.16783](https://arxiv.org/abs/2612.16783)|null|
+|**2026-12-10**|**SeisFlow: A Reusable Generative-Prior Framework for Unified Seismic Processing**|Hao Zhang et.al.|[2612.16654](https://arxiv.org/abs/2612.16654)|null|
+|**2026-12-10**|**OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport**|Qichao Wang et.al.|[2612.16641](https://arxiv.org/abs/2612.16641)|null|
+|**2026-12-10**|**SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching**|Yuxuan Li et.al.|[2612.16613](https://arxiv.org/abs/2612.16613)|null|
 |2026-12-03|ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation|Ziqi Ye et.al.|[2612.06315](https://arxiv.org/abs/2612.06315)|null|
 |2026-12-03|Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models|Bofang Jia et.al.|[2612.06153](https://arxiv.org/abs/2612.06153)|null|
 |2026-12-03|SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning|Haoxiang Ma et.al.|[2612.06090](https://arxiv.org/abs/2612.06090)|null|

@@ -1,9 +1,19 @@
 # Novel View Synthesis
 
-> Updated on 2026.12.07
+> Updated on 2026.12.11
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation**|Tianyi Yang et.al.|[2612.17071](https://arxiv.org/abs/2612.17071)|**[link](https://github.com/young-tianyi/driveverse)**|
+|**2026-12-10**|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis et.al.|[2612.16999](https://arxiv.org/abs/2612.16999)|null|
+|**2026-12-10**|**MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing**|Bainian Liu et.al.|[2612.16948](https://arxiv.org/abs/2612.16948)|**[link](https://github.com/QianQNanami/MoG)**|
+|**2026-12-09**|**Self-Supervised Camera-Controllable World Models with Latent Transform Attention**|Youngjoon Jeong et.al.|[2612.15909](https://arxiv.org/abs/2612.15909)|null|
+|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Yeji Choi et.al.|[2612.15485](https://arxiv.org/abs/2612.15485)|**[link](https://github.com/cvlab-kaist/DiFF3R)**|
+|**2026-12-09**|**WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction**|Jianjie Fang et.al.|[2612.15307](https://arxiv.org/abs/2612.15307)|**[link](https://github.com/serenditipy-AC/WorldScape)**|
+|**2026-12-09**|**Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos**|Jingrui Ye et.al.|[2612.14568](https://arxiv.org/abs/2612.14568)|null|
+|**2026-12-09**|**Beyond Vertex Interpolation: Mesh-Coupled Residual Appearance for Novel View Synthesis**|Jiaxiang Pan et.al.|[2612.14535](https://arxiv.org/abs/2612.14535)|null|
+|**2026-12-09**|**HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices**|Sewoong Park et.al.|[2612.14477](https://arxiv.org/abs/2612.14477)|null|
+|**2026-12-08**|**RobotDLSS: Sim-to-Real Rendering from Reference Images**|Xinyu Zhang et.al.|[2612.14021](https://arxiv.org/abs/2612.14021)|null|
 |2026-12-03|Agentic Geometric Perception|Seokju Cho et.al.|[2612.06322](https://arxiv.org/abs/2612.06322)|[link](https://github.com/USTCPCS/CVPR2018_attention)|
 |2026-12-03|Diffusion-Based View Synthesis Revisited|Jian Zhang et.al.|[2612.06207](https://arxiv.org/abs/2612.06207)|[link](https://github.com/phai-lab/ViewNext)|
 |2026-12-03|Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence|Zijian Zhang et.al.|[2612.06016](https://arxiv.org/abs/2612.06016)|null|

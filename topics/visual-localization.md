@@ -1,17 +1,20 @@
 # Visual Localization
 
-> Updated on 2026.12.07
+> Updated on 2026.12.11
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-03|CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|null|
-|2026-12-03|Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
-|2026-12-03|OrthoSLAM: Aerial Localization and Mapping without a Surface Model|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|[link](https://github.com/tum-vision/OrthoSLAM)|
-|2026-12-01|Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning|Zhenyu Li et.al.|[2612.01396](https://arxiv.org/abs/2612.01396)|null|
-|2026-12-01|USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting|Thanh Nguyen Canh et.al.|[2612.01170](https://arxiv.org/abs/2612.01170)|null|
+|**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425](https://arxiv.org/abs/2612.14425)|**[link](https://github.com/Mad-PCL/SEAL)**|
+|**2026-12-06**|**CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking**|Jiawen Wen et.al.|[2612.09833](https://arxiv.org/abs/2612.09833)|**[link](https://github.com/Jeffry-wen/CatchAnything)**|
+|**2026-12-06**|**Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation**|Azwad Raza Chowdhury et.al.|[2612.09360](https://arxiv.org/abs/2612.09360)|**[link](https://github.com/azuuuake/vpr-language-fusion-v2)**|
+|**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662](https://arxiv.org/abs/2612.05662)|**[link](https://github.com/Zhroyn/coresplat)**|
+|**2026-12-03**|**Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**|Eunjin Son et.al.|[2612.04982](https://arxiv.org/abs/2612.04982)|null|
+|**2026-12-03**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261](https://arxiv.org/abs/2612.04261)|**[link](https://github.com/tum-vision/OrthoSLAM)**|
+|**2026-12-01**|**Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**|Zhenyu Li et.al.|[2612.01396](https://arxiv.org/abs/2612.01396)|null|
+|**2026-12-01**|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh et.al.|[2612.01170](https://arxiv.org/abs/2612.01170)|null|
 |2026-11-27|Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight|Yusuf Günel et.al.|[2612.00042](https://arxiv.org/abs/2612.00042)|null|
-|2026-12-01|Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation|Zekai Li et.al.|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
-|2026-11-28|DescOver: Descriptor Overlap Leaks the Image|Simona Kocour et.al.|[2611.39084](https://arxiv.org/abs/2611.39084)|null|
+|**2026-12-01**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
+|**2026-11-28**|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour et.al.|[2611.39084](https://arxiv.org/abs/2611.39084)|null|
 |2026-11-27|Localization Is Sufficient for GPS-Denied Aerial Navigation|Rukai Gao et.al.|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
 |2026-11-26|VGGT- $μ$ : Lightweight Relative Pose Regression at Scale|Ludvig Dillén et.al.|[2611.36151](https://arxiv.org/abs/2611.36151)|null|
 |2026-11-26|LAPSE: An Egocentric Indoor Benchmark for Continual Visual Place Recognition across Scenes and Illumination|Guangyu Li et.al.|[2611.35750](https://arxiv.org/abs/2611.35750)|null|
