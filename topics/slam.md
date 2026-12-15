@@ -1,6 +1,6 @@
 # SLAM
 
-> Updated on 2026.12.11
+> Updated on 2026.12.15
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -80,7 +80,7 @@
 |2026-09-03|A comparative study on the accuracy & repeatability of mobile robotic platforms for the delivery of precision NDE measurement|SeyedMohammadAmin Nabi Pour et.al.|[2609.03794](https://arxiv.org/abs/2609.03794)|null|
 |2026-09-03|RoughSense: Lightweight Terrain-Induced Rover Vibration Prediction Using Point Clouds and IMU Feedback|Gabriel Manuel Garcia et.al.|[2609.03720](https://arxiv.org/abs/2609.03720)|null|
 |2026-09-02|AutoCompass: Accurate Visual Localization on Public Maps by Learning from Weak Labels|Javier Tirado-Garín et.al.|[2609.02798](https://arxiv.org/abs/2609.02798)|null|
-|2026-09-01|TAPVid-MV: A Benchmark for Tracking Any Point in 3D Across Multiple Views|Skanda Koppula et.al.|[2609.01899](https://arxiv.org/abs/2609.01899)|null|
+|2026-09-01|TAPVid-MV: A Benchmark for Tracking Any Point in 3D Across Multiple Views|Skanda Koppula et.al.|[2609.01899](https://arxiv.org/abs/2609.01899)|**[link](https://github.com/tapvidmv/tapvidmv.github.io)**|
 |2026-09-01|Monocular Depth Estimation from a Single Image: Progress and Opportunities|Muxin Liu et.al.|[2609.01172](https://arxiv.org/abs/2609.01172)|null|
 |2026-09-01|VOIM: Training-Free Open-Vocabulary 3D Instance Mapping for RGB-D and Monocular SLAM|Sangmin Song et.al.|[2609.00775](https://arxiv.org/abs/2609.00775)|null|
 |2026-08-31|Failure or Drift? Evaluating Monocular SLAM under Synthetic and Real-World Corruptions|Abhay Skaria Thomas et.al.|[2608.30690](https://arxiv.org/abs/2608.30690)|null|
@@ -187,7 +187,7 @@
 |2026-04-27|OpenPodcar2: a robust, ROS2 vehicle for self-driving research|Rakshit Soni et.al.|[2604.24242](https://arxiv.org/abs/2604.24242)|null|
 |2026-04-27|Event-based SLAM Benchmark for High-Speed Maneuvers|Sheng Zhong et.al.|[2604.24033](https://arxiv.org/abs/2604.24033)|null|
 |2026-04-24|Railway Artificial Intelligence Learning Benchmark (RAIL-BENCH): A Benchmark Suite for Perception in the Railway Domain|Annika Bätz et.al.|[2604.22507](https://arxiv.org/abs/2604.22507)|null|
-|2026-04-24|Holo360D: A Large-Scale Real-World Dataset with Continuous Trajectories for Advancing Panoramic 3D Reconstruction and Beyond|Jing Ou et.al.|[2604.22482](https://arxiv.org/abs/2604.22482)|**[link](https://github.com/Jou719/Holo360D)**|
+|2026-04-24|Holo360D: A Large-Scale Real-World Dataset with Continuous Trajectories for Advancing Panoramic 3D Reconstruction and Beyond|Jing Ou et.al.|[2604.22482](https://arxiv.org/abs/2604.22482)|[link](https://github.com/Jou719/Holo360D)|
 |2026-04-24|PoseFM: Relative Camera Pose Estimation Through Flow Matching|Dominik Kuczkowski et.al.|[2604.22350](https://arxiv.org/abs/2604.22350)|[link](https://github.com/helsinki-sda-group/posefm)|
 |2026-04-15|RadarSplat-RIO: Indoor Radar-Inertial Odometry with Gaussian Splatting-Based Radar Bundle Adjustment|Pou-Chun Kung et.al.|[2604.13492](https://arxiv.org/abs/2604.13492)|null|
 |2026-04-09|TinyDEVO: Deep Event-based Visual Odometry on Ultra-low-power Multi-core Microcontrollers|Alessandro Marchei et.al.|[2604.08060](https://arxiv.org/abs/2604.08060)|null|

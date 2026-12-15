@@ -1,19 +1,19 @@
 # Novel View Synthesis
 
-> Updated on 2026.12.11
+> Updated on 2026.12.15
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-10**|**DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation**|Tianyi Yang et.al.|[2612.17071](https://arxiv.org/abs/2612.17071)|**[link](https://github.com/young-tianyi/driveverse)**|
-|**2026-12-10**|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis et.al.|[2612.16999](https://arxiv.org/abs/2612.16999)|null|
-|**2026-12-10**|**MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing**|Bainian Liu et.al.|[2612.16948](https://arxiv.org/abs/2612.16948)|**[link](https://github.com/QianQNanami/MoG)**|
-|**2026-12-09**|**Self-Supervised Camera-Controllable World Models with Latent Transform Attention**|Youngjoon Jeong et.al.|[2612.15909](https://arxiv.org/abs/2612.15909)|null|
-|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Yeji Choi et.al.|[2612.15485](https://arxiv.org/abs/2612.15485)|**[link](https://github.com/cvlab-kaist/DiFF3R)**|
-|**2026-12-09**|**WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction**|Jianjie Fang et.al.|[2612.15307](https://arxiv.org/abs/2612.15307)|**[link](https://github.com/serenditipy-AC/WorldScape)**|
-|**2026-12-09**|**Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos**|Jingrui Ye et.al.|[2612.14568](https://arxiv.org/abs/2612.14568)|null|
-|**2026-12-09**|**Beyond Vertex Interpolation: Mesh-Coupled Residual Appearance for Novel View Synthesis**|Jiaxiang Pan et.al.|[2612.14535](https://arxiv.org/abs/2612.14535)|null|
-|**2026-12-09**|**HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices**|Sewoong Park et.al.|[2612.14477](https://arxiv.org/abs/2612.14477)|null|
-|**2026-12-08**|**RobotDLSS: Sim-to-Real Rendering from Reference Images**|Xinyu Zhang et.al.|[2612.14021](https://arxiv.org/abs/2612.14021)|null|
+|2026-12-10|DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation|Tianyi Yang et.al.|[2612.17071](https://arxiv.org/abs/2612.17071)|[link](https://github.com/young-tianyi/driveverse)|
+|2026-12-10|Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision|Ahmed Bourouis et.al.|[2612.16999](https://arxiv.org/abs/2612.16999)|null|
+|2026-12-10|MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing|Bainian Liu et.al.|[2612.16948](https://arxiv.org/abs/2612.16948)|[link](https://github.com/QianQNanami/MoG)|
+|2026-12-09|Self-Supervised Camera-Controllable World Models with Latent Transform Attention|Youngjoon Jeong et.al.|[2612.15909](https://arxiv.org/abs/2612.15909)|null|
+|2026-12-09|DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion|Yeji Choi et.al.|[2612.15485](https://arxiv.org/abs/2612.15485)|[link](https://github.com/cvlab-kaist/DiFF3R)|
+|2026-12-09|WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction|Jianjie Fang et.al.|[2612.15307](https://arxiv.org/abs/2612.15307)|[link](https://github.com/serenditipy-AC/WorldScape)|
+|2026-12-09|Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos|Jingrui Ye et.al.|[2612.14568](https://arxiv.org/abs/2612.14568)|null|
+|2026-12-09|Beyond Vertex Interpolation: Mesh-Coupled Residual Appearance for Novel View Synthesis|Jiaxiang Pan et.al.|[2612.14535](https://arxiv.org/abs/2612.14535)|null|
+|2026-12-09|HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices|Sewoong Park et.al.|[2612.14477](https://arxiv.org/abs/2612.14477)|null|
+|2026-12-08|RobotDLSS: Sim-to-Real Rendering from Reference Images|Xinyu Zhang et.al.|[2612.14021](https://arxiv.org/abs/2612.14021)|null|
 |2026-12-03|Agentic Geometric Perception|Seokju Cho et.al.|[2612.06322](https://arxiv.org/abs/2612.06322)|[link](https://github.com/USTCPCS/CVPR2018_attention)|
 |2026-12-03|Diffusion-Based View Synthesis Revisited|Jian Zhang et.al.|[2612.06207](https://arxiv.org/abs/2612.06207)|[link](https://github.com/phai-lab/ViewNext)|
 |2026-12-03|Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence|Zijian Zhang et.al.|[2612.06016](https://arxiv.org/abs/2612.06016)|null|
@@ -152,7 +152,7 @@
 |2026-06-01|VEDAL: Variational Error-Driven Asynchronous Learning for 3D Gaussian Splatting Pruning|Aoduo Li et.al.|[2606.02346](https://arxiv.org/abs/2606.02346)|null|
 |2026-05-29|Learning Global Motion with Compact Gaussians for Feed-Forward 4D Reconstruction|Mungyeom Kim et.al.|[2605.31595](https://arxiv.org/abs/2605.31595)|[link](https://github.com/cvlab-kaist/C4G)|
 |2026-05-29|RayDer: Scalable Self-Supervised Novel View Synthesis from Real-World Video|Ulrich Prestel et.al.|[2605.31535](https://arxiv.org/abs/2605.31535)|null|
-|2026-05-29|Triangle Splatting SLAM|Nicholas Fry et.al.|[2605.31419](https://arxiv.org/abs/2605.31419)|null|
+|2026-05-29|Triangle Splatting SLAM|Nicholas Fry et.al.|[2605.31419](https://arxiv.org/abs/2605.31419)|**[link](https://github.com/nmjfry/ts-slam)**|
 |2026-05-29|DSD-GS: Dynamic-Static Decomposition of Gaussian Splatting for Efficient and High-Fidelity Dynamic Scene Reconstruction|Youngtae Han et.al.|[2605.30863](https://arxiv.org/abs/2605.30863)|null|
 |2026-05-29|Equivariant Latent Alignment via Flow Matching under Group Symmetries|Sunghyun Kim et.al.|[2605.30705](https://arxiv.org/abs/2605.30705)|null|
 |2026-05-28|3DAE: Binaural Quality Assessment for Audio Novel View Synthesis with Spatial Maps and Benchmark|Jialu Xu et.al.|[2605.30469](https://arxiv.org/abs/2605.30469)|null|
@@ -166,8 +166,8 @@
 |2026-05-19|Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images|Matias Turkulainen et.al.|[2605.19656](https://arxiv.org/abs/2605.19656)|[link](https://github.com/nianticspatial/cross-view-splatter)|
 |2026-05-18|PIXLRelight: Controllable Relighting via Intrinsic Conditioning|Miguel Farinha et.al.|[2605.18735](https://arxiv.org/abs/2605.18735)|null|
 |2026-05-18|Resolving Representation Ambiguity in Feedforward Novel View Synthesis Transformer via Semantic-Spatial Decoupling|Yihang Wu et.al.|[2605.18599](https://arxiv.org/abs/2605.18599)|null|
-|2026-05-18|3D Skew Gaussian Splatting with Any Camera Trajectory Visualization Engine|Beizhen Zhao et.al.|[2605.18334](https://arxiv.org/abs/2605.18334)|null|
-|2026-05-18|RT-Splatting: Joint Reflection-Transmission Modeling with Gaussian Splatting|Ji Shi et.al.|[2605.18263](https://arxiv.org/abs/2605.18263)|null|
+|2026-05-18|3D Skew Gaussian Splatting with Any Camera Trajectory Visualization Engine|Beizhen Zhao et.al.|[2605.18334](https://arxiv.org/abs/2605.18334)|**[link](https://github.com/Ufere/Assingment_1)**|
+|2026-05-18|RT-Splatting: Joint Reflection-Transmission Modeling with Gaussian Splatting|Ji Shi et.al.|[2605.18263](https://arxiv.org/abs/2605.18263)|**[link](https://github.com/sjj118/RT-Splatting)**|
 |2026-05-18|Efficient 3D Content Reconstruction and Generation|Jiahao Li et.al.|[2605.18052](https://arxiv.org/abs/2605.18052)|null|
 |2026-05-18|Accelerating 3D Gaussian Splatting using Tensor Cores|Sheng Li et.al.|[2605.17855](https://arxiv.org/abs/2605.17855)|null|
 |2026-05-13|Z-Order Transformer for Feed-Forward Gaussian Splatting|Can Wang et.al.|[2605.13465](https://arxiv.org/abs/2605.13465)|null|
