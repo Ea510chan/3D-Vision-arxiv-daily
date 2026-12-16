@@ -1,8 +1,8 @@
 # 3D Vision arXiv Daily 🚀
 
 > 🌐 Start here: **[GitHub Pages](https://ea510chan.github.io/3D-Vision-arxiv-daily/)**
-> Updated on 2026.12.15
-> Topics: 9 | Total papers: 2939
+> Updated on 2026.12.16
+> Topics: 9 | Total papers: 3007
 > Usage instructions: [here](./docs/README.md#usage)
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
 
@@ -16,15 +16,15 @@
 
 | | Topic | Latest Update | Papers | Link |
 |---|---|---|---|---|
-| 🧭 | Point Cloud Registration | 2026-11-23 | 210 | [Point Cloud Registration](topics/point-cloud-registration.md) |
-| 🧩 | Image Matching | 2026-12-03 | 225 | [Image Matching](topics/image-matching.md) |
-| 🛰️ | SLAM | 2026-11-30 | 421 | [SLAM](topics/slam.md) |
-| 🧱 | 3D Reconstruction | 2026-12-03 | 572 | [3D Reconstruction](topics/3d-reconstruction.md) |
-| 🎥 | Novel View Synthesis | 2026-12-10 | 198 | [Novel View Synthesis](topics/novel-view-synthesis.md) |
-| 🗺️ | Visual Localization | 2026-12-09 | 567 | [Visual Localization](topics/visual-localization.md) |
-| 📍 | 3D Localization | 2026-12-07 | 75 | [3D Localization](topics/3d-localization.md) |
-| 🌍 | World Model | 2026-12-03 | 310 | [World Model](topics/world-model.md) |
-| 🌊 | Flow Matching | 2026-12-10 | 361 | [Flow Matching](topics/flow-matching.md) |
+| 🧭 | Point Cloud Registration | 2026-12-14 | 216 | [Point Cloud Registration](topics/point-cloud-registration.md) |
+| 🧩 | Image Matching | 2026-12-11 | 230 | [Image Matching](topics/image-matching.md) |
+| 🛰️ | SLAM | 2026-12-15 | 431 | [SLAM](topics/slam.md) |
+| 🧱 | 3D Reconstruction | 2026-12-15 | 582 | [3D Reconstruction](topics/3d-reconstruction.md) |
+| 🎥 | Novel View Synthesis | 2026-12-15 | 208 | [Novel View Synthesis](topics/novel-view-synthesis.md) |
+| 🗺️ | Visual Localization | 2026-12-15 | 571 | [Visual Localization](topics/visual-localization.md) |
+| 📍 | 3D Localization | 2026-12-15 | 78 | [3D Localization](topics/3d-localization.md) |
+| 🌍 | World Model | 2026-12-15 | 320 | [World Model](topics/world-model.md) |
+| 🌊 | Flow Matching | 2026-12-15 | 371 | [Flow Matching](topics/flow-matching.md) |
 
 ## How It Works
 

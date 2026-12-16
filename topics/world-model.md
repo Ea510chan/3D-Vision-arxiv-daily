@@ -1,9 +1,19 @@
 # World Model
 
-> Updated on 2026.12.15
+> Updated on 2026.12.16
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](https://arxiv.org/abs/2612.25140)|null|
+|**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration**|Taoyuan Yu et.al.|[2612.25117](https://arxiv.org/abs/2612.25117)|null|
+|**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011](https://arxiv.org/abs/2612.25011)|null|
+|**2026-12-15**|**CSVR: Code as a World Simulator, Video Models as Real-Time Renderers**|Junhao Chen et.al.|[2612.25010](https://arxiv.org/abs/2612.25010)|null|
+|**2026-12-15**|**Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models**|Xin Chen et.al.|[2612.24987](https://arxiv.org/abs/2612.24987)|null|
+|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
+|**2026-12-15**|**Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors**|Carmen Wang et.al.|[2612.24874](https://arxiv.org/abs/2612.24874)|null|
+|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](https://arxiv.org/abs/2612.24835)|null|
+|**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Yiming Gong et.al.|[2612.24777](https://arxiv.org/abs/2612.24777)|null|
+|**2026-12-15**|**Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control**|Hang Zhou et.al.|[2612.24638](https://arxiv.org/abs/2612.24638)|null|
 |2026-12-03|Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours|Jerry Xiong et.al.|[2612.06312](https://arxiv.org/abs/2612.06312)|null|
 |2026-12-03|Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing|Hao Phung et.al.|[2612.06310](https://arxiv.org/abs/2612.06310)|[link](https://github.com/Cornell-VAILab/DnA)|
 |2026-12-03|Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients|Tianhao Zang et.al.|[2612.06199](https://arxiv.org/abs/2612.06199)|null|

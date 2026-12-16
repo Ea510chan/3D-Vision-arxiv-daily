@@ -1,13 +1,19 @@
 # Point Cloud Registration
 
-> Updated on 2026.12.15
+> Updated on 2026.12.16
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-11-23|Exact Volume-Preserving Diffeomorphic Shear Splitting: Continuous-Discrete Geometric Bounds, Reversible Memory Backpropagation, and Expressivity Frontiers in Volumetric Mapping|Alvaro Garcia-Casas et.al.|[2611.31343](https://arxiv.org/abs/2611.31343)|null|
-|2026-11-23|GeLiFiSH: Recursive LiDAR Keypoint Estimation with Ground and Moving Object Segmentation|Nikolaos Stathoulopoulos et.al.|[2611.30402](https://arxiv.org/abs/2611.30402)|null|
-|2026-11-21|PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes|Na Yu et.al.|[2611.28820](https://arxiv.org/abs/2611.28820)|null|
-|2026-11-19|ConRef: Auditing Reference Reliability in 2D/3D Registration Benchmarks|Jianfeng Yue et.al.|[2611.26758](https://arxiv.org/abs/2611.26758)|null|
+|**2026-12-14**|**Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration**|Qinghe Liu et.al.|[2612.21749](https://arxiv.org/abs/2612.21749)|**[link](https://github.com/Ben-Lau1/FP-CVO)**|
+|**2026-12-09**|**$π^2$ : A Simple Framework for 2D-to-3D Registration**|Hao Deng et.al.|[2612.14862](https://arxiv.org/abs/2612.14862)|null|
+|**2026-12-09**|**Same Pose, Different Pieces: Aligning and Canonicalizing Partial Point Clouds Across Object Categories via Semantically Guided SO(3)-Equivariant Pooling**|Roy Amoyal et.al.|[2612.14494](https://arxiv.org/abs/2612.14494)|null|
+|**2026-12-13**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085](https://arxiv.org/abs/2612.11085)|**[link](https://github.com/Ea510chan/PRISM)**|
+|**2026-12-02**|**Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios**|Zhichao Gou et.al.|[2612.03804](https://arxiv.org/abs/2612.03804)|null|
+|**2026-11-27**|**Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT**|Chou Mo et.al.|[2611.37901](https://arxiv.org/abs/2611.37901)|null|
+|**2026-11-23**|**Exact Volume-Preserving Diffeomorphic Shear Splitting: Continuous-Discrete Geometric Bounds, Reversible Memory Backpropagation, and Expressivity Frontiers in Volumetric Mapping**|Alvaro Garcia-Casas et.al.|[2611.31343](https://arxiv.org/abs/2611.31343)|null|
+|**2026-11-23**|**GeLiFiSH: Recursive LiDAR Keypoint Estimation with Ground and Moving Object Segmentation**|Nikolaos Stathoulopoulos et.al.|[2611.30402](https://arxiv.org/abs/2611.30402)|null|
+|**2026-11-21**|**PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes**|Na Yu et.al.|[2611.28820](https://arxiv.org/abs/2611.28820)|null|
+|**2026-11-19**|**ConRef: Auditing Reference Reliability in 2D/3D Registration Benchmarks**|Jianfeng Yue et.al.|[2611.26758](https://arxiv.org/abs/2611.26758)|null|
 |2026-11-19|I See You: Initial Multi-Robot LiDAR Registration with Mutual-Observation Checks|Jonathan Lichtenfeld et.al.|[2611.26276](https://arxiv.org/abs/2611.26276)|null|
 |2026-11-19|Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU|Zhenghao Zou et.al.|[2611.26083](https://arxiv.org/abs/2611.26083)|null|
 |2026-11-17|Kolibri: Color Finds the Place, Refinement Sets the Pose for RGB-D Localization in Colored Point Clouds|Leonel Aguilar et.al.|[2611.22829](https://arxiv.org/abs/2611.22829)|null|

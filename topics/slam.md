@@ -1,9 +1,19 @@
 # SLAM
 
-> Updated on 2026.12.15
+> Updated on 2026.12.16
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](https://arxiv.org/abs/2612.24835)|null|
+|**2026-12-15**|**CROSS 2: Multi-Session Mapping with Change-Robust Relocalization**|Jiaming Wang et.al.|[2612.23926](https://arxiv.org/abs/2612.23926)|null|
+|**2026-12-14**|**TTRG-Planner: A Robust Multi-Story Global Path Planner**|Liam Boyle et.al.|[2612.22667](https://arxiv.org/abs/2612.22667)|null|
+|**2026-12-14**|**SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots**|Yaxuan Wang et.al.|[2612.22314](https://arxiv.org/abs/2612.22314)|null|
+|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](https://arxiv.org/abs/2612.21135)|null|
+|**2026-12-12**|**MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments**|Lucas B. V. de Cordova et.al.|[2612.20047](https://arxiv.org/abs/2612.20047)|null|
+|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](https://arxiv.org/abs/2612.19983)|null|
+|**2026-12-11**|**Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines**|Vlad-Petru Nitu et.al.|[2612.19468](https://arxiv.org/abs/2612.19468)|null|
+|**2026-12-11**|**TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture**|Jun Dong et.al.|[2612.19271](https://arxiv.org/abs/2612.19271)|null|
+|**2026-12-11**|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana et.al.|[2612.18840](https://arxiv.org/abs/2612.18840)|null|
 |2026-11-25|GeoSCope: Grounded, Stable and Controllable Driving World Models|Marius Kästingschäfer et.al.|[2611.41463](https://arxiv.org/abs/2611.41463)|null|
 |2026-11-30|FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry|Haoda Zhu et.al.|[2611.40722](https://arxiv.org/abs/2611.40722)|null|
 |2026-11-28|5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview|Benjamin Kiefer et.al.|[2611.38779](https://arxiv.org/abs/2611.38779)|null|

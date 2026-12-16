@@ -1,14 +1,19 @@
 # Image Matching
 
-> Updated on 2026.12.15
+> Updated on 2026.12.16
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|2026-12-03|Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection|Haojin He et.al.|[2612.05684](https://arxiv.org/abs/2612.05684)|null|
-|2026-12-02|MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs|Zhiming Wu et.al.|[2612.03910](https://arxiv.org/abs/2612.03910)|[link](https://github.com/LittlePotatoW/microglue)|
-|2026-12-01|Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images|Jonathan Sterckx et.al.|[2612.01372](https://arxiv.org/abs/2612.01372)|null|
-|2026-12-01|Booster++: Structured Context Learning for Local Descriptor Enhancement|Wenhao Lin et.al.|[2612.01161](https://arxiv.org/abs/2612.01161)|null|
-|2026-12-01|UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation|Soumitri Chattopadhyay et.al.|[2612.01001](https://arxiv.org/abs/2612.01001)|null|
+|**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](https://arxiv.org/abs/2612.18375)|null|
+|**2026-12-09**|**Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves**|Jaivardhan Biyani et.al.|[2612.14912](https://arxiv.org/abs/2612.14912)|null|
+|**2026-12-09**|**A Spatially Composable Visual Magnitude Direction Enables Causal Control of Quantity Decisions in Vision-Language Models**|Libo Long et.al.|[2612.14485](https://arxiv.org/abs/2612.14485)|null|
+|**2026-12-09**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](https://arxiv.org/abs/2612.13496)|null|
+|**2026-12-08**|**CLORB: Augmenting ORB with Self-Generated Global Context**|Masaki Satoh et.al.|[2612.12536](https://arxiv.org/abs/2612.12536)|null|
+|**2026-12-07**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](https://arxiv.org/abs/2612.05684)|null|
+|**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](https://arxiv.org/abs/2612.03910)|null|
+|**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](https://arxiv.org/abs/2612.01372)|null|
+|**2026-12-01**|**Booster++: Structured Context Learning for Local Descriptor Enhancement**|Wenhao Lin et.al.|[2612.01161](https://arxiv.org/abs/2612.01161)|null|
+|**2026-12-01**|**UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation**|Soumitri Chattopadhyay et.al.|[2612.01001](https://arxiv.org/abs/2612.01001)|null|
 |2026-11-28|Keystone: Proper Refinement Matters More Than Accurate SfM Initialization|Sithu Aung et.al.|[2611.39121](https://arxiv.org/abs/2611.39121)|null|
 |2026-11-26|BRIEF Parameter Analysis and the Colour Extension for Texture Classification|Qinhao Wu et.al.|[2611.36688](https://arxiv.org/abs/2611.36688)|null|
 |2026-11-26|HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance|Fedor Zolotarev et.al.|[2611.36112](https://arxiv.org/abs/2611.36112)|null|
